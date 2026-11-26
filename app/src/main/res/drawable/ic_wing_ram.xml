@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Processor pins -->
+    <path
+        android:pathData="M11,3 V7 M15,3 V7 M21,3 V7 M25,3 V7 M11,29 V33 M15,29 V33 M21,29 V33 M25,29 V33 M3,11 H7 M3,15 H7 M3,21 H7 M3,25 H7 M29,11 H33 M29,15 H33 M29,21 H33 M29,25 H33"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeColor="#D9B464" />
+    <!-- Outer chip body -->
+    <path android:pathData="M8,7 H28 A2,2 0 0 1 30,9 V27 A2,2 0 0 1 28,29 H8 A2,2 0 0 1 6,27 V9 A2,2 0 0 1 8,7 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="6" android:startY="7" android:endX="30" android:endY="29" android:type="linear">
+                <item android:offset="0" android:color="#FFF3CE" />
+                <item android:offset="0.55" android:color="#CFA85B" />
+                <item android:offset="1" android:color="#8F6927" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner die recess -->
+    <path
+        android:pathData="M10.5,11 H25.5 V25 H10.5 Z"
+        android:fillColor="#1A212B" />
+    <!-- Embossed RAM bars inside chip -->
+    <path
+        android:pathData="M13,15.5 H23 M13,18.5 H20 M13,21.5 H23"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeColor="#F3DC9E" />
+</vector>

@@ -1,0 +1,538 @@
+# TV Rescue Home Screen
+## ZOZ UX/UI Audit, Accessibility Redesign & Center-Orbit Animation Guide
+
+**Product:** TV Rescue by Egyphs Entertainment  
+**Screen:** Android TV home / rescue dashboard  
+**Design revision:** Center Core / Orbital Rescue  
+**Reference screenshot:** [attached home screen](assets/19_14_49_01.png)  
+**Audience:** users sitting approximately 10 feet from the TV, using a D-pad remote, in English or Arabic  
+
+---
+
+## 1. Design decision
+
+Keep the strongest idea in the current screen: **the large central circular icon**. Replace the current radial diagram with a single interaction model called the **Rescue Core**.
+
+The Rescue Core is the visual and functional center of the app. Every maintenance process is represented by an orbiting process node. When a process runs, its node leaves the orbit, travels into the center, transforms into the active process icon, performs a clear animation, and returns as a completed state. The user sees a direct relationship between:
+
+> **This process → this action → this visible result.**
+
+The center is not decoration. It is the primary action, current operation, progress surface, and final result surface.
+
+### Product promise on the screen
+
+**English:** `One calm place to get your TV back to normal.`  
+**Arabic:** `مكان واحد لإعادة التلفاز إلى أدائه الطبيعي بهدوء.`
+
+Primary CTA:
+
+- English: `RESCUE MY TV`
+- Arabic: `إنقاذ التلفاز الآن`
+
+Supporting line:
+
+- English: `Run a safe check, clean what we can, and show the next best action.`
+- Arabic: `نفّذ فحصاً آمناً، ونظّف ما يمكننا تنظيفه، واعرض الخطوة الأفضل التالية.`
+
+---
+
+## 2. Audit of the attached screen
+
+![Current attached home screen](https://private-us-east-1.manuscdn.com/sessionFile/23bjAfZl4xcgg4IEqLHa8n/sandbox/HbwecnZmfxMZIY7WQobkV4-images_1795092947756_na1fn_L2hvbWUvdWJ1bnR1L3JhbWNsZWFuZXIvZG9jcy9hc3NldHMvMTlfMTRfNDlfMDE.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvMjNiakFmWmw0eGNnZzRJRXFMSGE4bi9zYW5kYm94L0hid2VjblptZnhNWklZN1dRb2JrVjQtaW1hZ2VzXzE3OTUwOTI5NDc3NTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzSmhiV05zWldGdVpYSXZaRzlqY3k5aGMzTmxkSE12TVRsZk1UUmZORGxmTURFLnBuZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzI5MjgwMH19fV19&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEUCIQDmx45-2Pb8ezt0EPE0Uuisly8j7U4j1HooWVwa4Cs8xQIgVk6bH-X1j6u5Uq~lwSzGU4Dk6J79OmiPlYrOX48nQEc_)
+
+### 2.1 What already works
+
+| Strength | Why it matters |
+|---|---|
+| The center circle is memorable | It creates a unique product signature instead of looking like a generic settings screen. |
+| The orbit suggests an active maintenance system | It can become a powerful process metaphor if the number of nodes and labels are reduced. |
+| Gold, charcoal, mint, and cyan feel premium | The palette fits Egyphs Entertainment and can support state communication. |
+| The screen is visibly TV-oriented | Large surface areas, a dark background, and landscape composition are appropriate for couch-distance use. |
+| The numbered process list creates an execution sequence | The list can become a compact accessible status rail instead of duplicating the orbit. |
+
+### 2.2 Critical usability problems
+
+| Severity | Finding | User impact | Redesign response |
+|---|---|---|---|
+| P0 | Too many competing controls across the top, left, center, and right. | Users do not know where to start, especially when the TV already feels slow. | Make the Rescue Core the clear primary action. Collapse secondary destinations into a small utility rail. |
+| P0 | The orbit nodes, numbered list, and left action buttons repeat similar concepts. | The user has to decode three different navigation models. | One canonical process model: orbit nodes are the action map; the right rail is only progress/detail. |
+| P0 | Text is too small and low contrast for ten-foot viewing. | Older users and users with weak vision cannot scan the screen reliably. | Increase key labels, shorten copy, use high-contrast pairings, and provide a Large Text mode. |
+| P1 | The current center reads partly as a result card and partly as a button. | Users may not know whether to press the center, a process node, or a side button. | Center idle state is one explicit CTA; active state is clearly non-interactive progress; complete state is a result card. |
+| P1 | Arabic labels compete with dense English/Latin utility text. | Mixed direction and tiny numerals increase cognitive load. | Use true RTL layout rules, localized labels, stable number formatting, and mirrored content rails. |
+| P1 | Status colors carry too much meaning. | Mint/amber/cyan can be misread or missed by color-blind users. | Pair every color with icon, label, and shape change. Never communicate state by color alone. |
+| P1 | Several controls look like pills but have weak focus hierarchy. | D-pad users may lose the focused item. | Use one high-contrast focus treatment: 4 px brass outline + soft glow + scale 1.03. |
+| P2 | The top navigation is visually heavy for a rescue moment. | Users encounter navigation before the recovery action. | Put navigation in a quiet top utility strip; keep it visually subordinate. |
+| P2 | The design promises a complex operation without communicating action boundaries. | Users may assume the app automatically controls every system function. | Show action status labels: `RUNNING`, `ANDROID CONFIRMATION`, `DONE`, `NOT AVAILABLE`. |
+| P2 | The radial nodes appear static in the screenshot. | The concept feels like a dashboard diagram instead of a useful action. | Make each node physically travel to the center during its process. |
+
+### 2.3 UX audit scorecard
+
+| Category | Current | Target | Main fix |
+|---|---:|---:|---|
+| Visual hierarchy | 2/5 | 5/5 | One primary center action. |
+| D-pad discoverability | 2/5 | 5/5 | Deterministic focus order and strong focus state. |
+| Ten-foot readability | 2/5 | 5/5 | Larger type, less copy, higher contrast. |
+| Process comprehension | 3/5 | 5/5 | Orbit-to-center animation with explicit labels. |
+| Arabic/RTL readiness | 2/5 | 5/5 | Mirrored rails, localized copy, tested focus order. |
+| Feedback after action | 2/5 | 5/5 | Center progress, completion pulse, result summary. |
+| Accessibility | 2/5 | 5/5 | Text + icon + shape + reduced-motion mode. |
+| Brand distinctiveness | 4/5 | 5/5 | Make the center Rescue Core the brand signature. |
+
+---
+
+## 3. Revised home-screen composition
+
+### 3.1 Screen anatomy at 1920×1080
+
+Use a 5% horizontal safe margin and 6% vertical safe margin. The center of the screen is the center of the Rescue Core, not the center of the whole content column.
+
+```text
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  [Egyphs mark] TV RESCUE                         EN / ع  ● TV READY  ⚙       │
+│  by Egyphs Entertainment                                                       │
+│                                                                              │
+│             process node                 process node                        │
+│                         ╭──────────────╮                                    │
+│                 node  ╭──│  RESCUE CORE │──╮  node                           │
+│                       │  │              │  │                                 │
+│             node  ────┤  │  72% / READY  │  ├────  node                      │
+│                       │  │              │  │                                 │
+│                 node  ╰──│ RESCUE MY TV │──╯  node                           │
+│                         ╰──────────────╯                                    │
+│                                                                              │
+│  TV FEELS SLOW?                                  CURRENT RUN                  │
+│  Run a safe check and see exactly                  1  Health check      ✓     │
+│  what happened.                                    2  Own cache          ✓     │
+│                                                     3  System cleanup     ○     │
+│  [ RESCUE MY TV ]                                  4  App recovery       ○     │
+│                                                                              │
+│  [Apps] [Storage] [Learn]                         READY · WORKS OFFLINE      │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+### 3.2 Layout regions
+
+**Top utility strip:** brand lockup at start, language switch, TV-ready status, and Settings at end. It is quiet, small, and never visually louder than the center.
+
+**Center Rescue Core:** 280–360 px diameter at 1080p. The core contains the brand icon, state label, progress ring, and one CTA in idle mode. Orbit nodes are 112–136 px diameter and never contain paragraphs.
+
+**Lower-left intent panel:** a short symptom prompt and the main action. This duplicates the center CTA only as a text anchor for accessibility and discoverability. It must not introduce a second competing action.
+
+**Right run rail:** a concise, numbered process status list. It is the accessible textual mirror of the orbit. It must update as the active node moves into the center.
+
+**Bottom utility rail:** Apps, Storage, Learn. These are secondary destinations with lower visual emphasis.
+
+### 3.3 Orbit node set
+
+Use no more than six orbit nodes on the home screen:
+
+1. `Health` / `الحالة`
+2. `Own files` / `ملفاتنا`
+3. `System cache` / `ذاكرة النظام`
+4. `Apps` / `التطبيقات`
+5. `Restart` / `إعادة التشغيل`
+6. `Updates` / `التحديثات`
+
+Each node has:
+
+- one icon;
+- one short label;
+- one state badge or glyph;
+- optional small value, such as `12 MB`;
+- no more than two lines of text.
+
+A node is not a free-floating decoration. It is either `idle`, `focused`, `queued`, `active`, `waiting for user`, `complete`, `skipped`, or `unavailable`.
+
+---
+
+## 4. Rescue Core state design
+
+### 4.1 Idle state
+
+The center uses the TV Rescue shield/TV icon inside a brass halo.
+
+```text
+       ┌──────────────────────┐
+       │       TV icon        │
+       │                      │
+       │   READY TO RESCUE    │
+       │  RESCUE MY TV        │
+       └──────────────────────┘
+```
+
+The center must have one clear focus target. The default focus lands on the center CTA. Orbit nodes are reachable with D-pad movement, but not required to start the main rescue.
+
+### 4.2 Active state
+
+When a process is running, the center changes from CTA to operation status:
+
+- Active process icon is large and centered.
+- Progress ring moves around the icon.
+- Process name is visible above or below the icon.
+- A concise status line explains the real action.
+- The center is temporarily not pressable unless Cancel is explicitly offered.
+
+Example:
+
+- `CHECKING DEVICE HEALTH`
+- `Reading the memory signal Android makes available`
+- Arabic: `فحص حالة الجهاز`
+- Arabic detail: `قراءة مؤشرات الذاكرة التي يتيحها Android`
+
+### 4.3 System-confirmation state
+
+When Android takes over, the center must not pretend the action has completed.
+
+- Icon changes to an external/system handoff symbol.
+- Ring pauses at 75% or changes to a waiting pattern.
+- Label: `ANDROID CONFIRMATION` / `تأكيد من Android`
+- Detail: `Choose Force stop or Clear cache in Android, then return here.`
+- Arabic: `اختر فرض الإيقاف أو مسح ذاكرة التخزين المؤقت في Android ثم عد إلى هنا.`
+
+### 4.4 Complete state
+
+The active icon transforms into a mint check inside the Rescue Core. The completed process node receives a check badge and returns to its orbit position.
+
+- `DONE` / `تم`
+- `12 MB of TV Rescue files cleaned` / `تم تنظيف 12 ميجابايت من ملفات TV Rescue`
+- Never say `12 MB RAM freed` for a file-cache action.
+
+### 4.5 Unavailable state
+
+Use a muted outline icon and a clear label:
+
+- `NOT AVAILABLE ON THIS TV`
+- `غير متاح على هذا التلفاز`
+
+Explain the next manual action if one exists. Do not leave an empty node or silently skip it.
+
+---
+
+## 5. Process motion concept: Orbit-to-Core choreography
+
+### 5.1 The signature moment
+
+The signature interaction is **Process Pull-In**:
+
+1. User selects a process node or the main Rescue CTA.
+2. The orbit gently slows and dims.
+3. The selected node lifts forward, grows from 112 px to 148 px, and travels along a curved path into the center.
+4. The node icon morphs into the central process icon.
+5. The center ring expands to become a progress ring.
+6. The process runs with a restrained, high-end effect.
+7. The center resolves into a check or system handoff state.
+8. The completed node returns to the orbit with a completed badge.
+9. The next queued node moves into the center after a short breathing pause.
+
+This should feel like a calm instrument panel, not a slot machine or a fake “cleaning blast.”
+
+### 5.2 Animation timeline
+
+| Phase | Duration | Motion | Sound/haptic | Accessibility fallback |
+|---|---:|---|---|---|
+| Focus settle | 120 ms | Brass outline and 1.03 scale-up. | Optional soft focus tick. | Immediate outline, no scale. |
+| Queue preparation | 180 ms | Other nodes dim to 55%; orbit rotation slows to 0.6×. | None. | Crossfade only. |
+| Process Pull-In | 360 ms | Curved spring path from node to center; scale 1.0 → 1.25 → 1.0. | Soft low-volume whoosh. | Fade node out + center icon fade in. |
+| Icon morph | 240 ms | Node glyph cross-morphs into active glyph. | None. | Crossfade between icons. |
+| Active scan | 900 ms loop | Progress ring sweeps once every 1.6 s; small halo breathes 0.96 → 1.04. | Optional quiet pulse once per process, not per loop. | Static ring + text progress. |
+| Completion resolve | 320 ms | Ring fills mint, check draws in, halo expands 1.0 → 1.12 and settles. | One soft completion chime. | Immediate check + `Done` label. |
+| Return to orbit | 420 ms | Completed node travels back to original orbit slot with a mint check badge. | None. | Fade out center badge and reveal completed node. |
+| Next-step pause | 260 ms | Center breathes once before next node. | None. | No pause; update text immediately. |
+
+### 5.3 Easing
+
+Use motion tokens rather than ad hoc animation curves:
+
+```text
+motion.focus       120ms ease-out
+motion.fade        180ms ease-in-out
+motion.pullIn      360ms cubic-bezier(0.22, 1, 0.36, 1)
+motion.morph       240ms ease-in-out
+motion.complete    320ms cubic-bezier(0.34, 1.56, 0.64, 1)
+motion.return      420ms cubic-bezier(0.22, 1, 0.36, 1)
+```
+
+Use one overshoot only for the completion check and keep it subtle. Do not bounce the entire screen.
+
+### 5.4 Per-process visual language
+
+| Process | Icon | Accent | Effect |
+|---|---|---|---|
+| Health | pulse/heart monitor | Mint + support blue | Thin scanning line passes across the inner ring. |
+| Own files | small shield/file | Brass | Tiny square particles converge inward, maximum 6 particles. |
+| System cache | stacked layers | Amber | Layered ring segments collapse into one clean ring. |
+| Apps | four-square grid | Cyan/blue | Four small dots orbit once, then resolve into the app grid. |
+| Restart | circular arrow | Brass + mint | Ring completes one controlled turn, never an infinite spinner. |
+| Updates | download/arrow | Blue | One line descends into the center and becomes a check. |
+
+Effects are symbolic and short. They must never imply deletion of data unless that is the actual operation.
+
+### 5.5 Sequential rescue choreography
+
+For a full rescue run, use this rhythm:
+
+```text
+0.00s  Center CTA receives focus
+0.12s  User presses Select
+0.12s  Orbit dims; Health node begins Pull-In
+0.60s  Health is centered; scan begins
+1.80s  Health resolves; node returns with check
+2.06s  Own files node Pull-In
+2.54s  Own files cleanup resolves with exact bytes
+2.86s  System cache node Pull-In if eligible
+3.34s  System action opens or resolves as unavailable
+4.00s  Apps node Pull-In only when a candidate exists
+4.48s  User-confirmation state pauses the sequence
+return When user returns, update the result and continue or finish
+```
+
+Never force the user to watch a long animation before a necessary system action. If the real action is complete in 200 ms, use a 240–320 ms confirmation animation and move on.
+
+---
+
+## 6. D-pad and focus design
+
+### 6.1 Focus order
+
+Default focus order:
+
+1. Rescue Core / main CTA.
+2. Orbit nodes by spatial direction.
+3. Right run rail detail link.
+4. Bottom utility rail.
+5. Top utility controls.
+
+The directional map must be explicitly defined. Do not rely on an accidental DOM/React tree order for a radial layout.
+
+### 6.2 Focus appearance
+
+Focused element:
+
+- 4 px brass outline;
+- 8–14 px soft brass outer glow;
+- subtle scale to 1.03;
+- label brightness increase;
+- optional small focus marker, such as a brass notch.
+
+Do not use only a color change. Focus must remain visible when the user is several meters away.
+
+### 6.3 Selection behavior
+
+- Focus does not run a process.
+- Select runs the focused process or opens its detail screen.
+- Long press is not required.
+- Back exits an active routine only after a clear confirmation if work is in progress.
+- When the user returns from Android Settings, restore the same process result screen and announce the current state.
+
+### 6.4 Accessibility semantics
+
+Expose the orbit as a logical list to screen readers:
+
+```text
+Rescue My TV, button, ready
+Health, process 1 of 6, complete
+Own files, process 2 of 6, not started
+System cache, process 3 of 6, available
+Apps, process 4 of 6, not started
+Restart, process 5 of 6, available
+Updates, process 6 of 6, available
+```
+
+When a process starts, announce a polite live update:
+
+- `Checking device health.`
+- `Health check complete.`
+- `Android confirmation required.`
+
+Never announce every animation frame or progress percentage change.
+
+---
+
+## 7. Accessibility and readability redesign
+
+### 7.1 Typography changes
+
+The attached screenshot relies on tiny microcopy and dense labels. Replace it with a stricter TV scale:
+
+| Element | Minimum at 1080p | Recommendation |
+|---|---:|---:|
+| Hero CTA | 24 px | 28–32 px bold |
+| Process node label | 16 px | 18–20 px semibold |
+| Active process title | 24 px | 28 px bold |
+| Supporting copy | 16 px | 18–20 px, max 2 lines |
+| Utility labels | 14 px | 16 px |
+| Metric value | 30 px | 36–48 px |
+
+Arabic text should receive the same visual weight as English. Do not shrink Arabic to fit a fixed English-width pill. Allow label cards to grow or use shorter localized strings.
+
+### 7.2 Contrast and state
+
+Use the established TV Rescue palette but enforce pairings:
+
+- Primary text on `#0D1014` or `#151A20`.
+- Muted text only for secondary information, never for the only label of an action.
+- Brass focus against `#0D1014`.
+- Mint complete state with a text label and check icon.
+- Amber waiting state with a pause/hand icon and text.
+- Coral only for an urgent action, paired with an explicit title.
+
+### 7.3 Motion reduction
+
+Respect the Android system reduced-motion preference when exposed. In reduced-motion mode:
+
+- Remove orbit movement and curved travel.
+- Replace with a 180 ms crossfade and a 1 px progress fill.
+- Keep state changes, labels, icons, and completion check.
+- Do not disable feedback, only decorative movement.
+
+### 7.4 Cognitive load
+
+At any moment, show only:
+
+- what is happening now;
+- what just happened;
+- what the user can do next.
+
+The user should not need to read a long explanation before pressing Rescue My TV. Education belongs in `Why this works`, after the primary recovery path is clear.
+
+---
+
+## 8. English and Arabic screen-copy map
+
+| State | English | Arabic |
+|---|---|---|
+| Idle title | Ready to rescue | جاهز للإنقاذ |
+| Main CTA | Rescue My TV | إنقاذ التلفاز الآن |
+| Health active | Checking device health | فحص حالة الجهاز |
+| Own cache active | Cleaning TV Rescue files | تنظيف ملفات TV Rescue |
+| System cache available | System cleanup available | تنظيف النظام متاح |
+| App active | Checking apps | فحص التطبيقات |
+| Waiting | Waiting for your confirmation | بانتظار تأكيدك |
+| Complete | Done | تم |
+| Stable result | Your TV is ready | التلفاز جاهز الآن |
+| Restart result | A restart is the next best step | إعادة التشغيل هي الخطوة الأفضل الآن |
+| Unavailable | Not available on this TV | غير متاح على هذا التلفاز |
+| Offline footer | Works offline | يعمل دون اتصال |
+
+Arabic layout rules:
+
+- Use RTL for content flow, but keep the orbit geometry centered and stable.
+- Mirror left/right utility rails and directional chevrons where semantically appropriate.
+- Keep the Rescue Core centered; do not move it to the right in RTL.
+- Keep brand names `TV Rescue` and `EGYPHS ENTERTAINMENT` in Latin form.
+- Keep units and numbers readable; use locale-aware formatting without reversing package names or technical strings.
+- Validate focus movement with a real Arabic locale on an Android TV emulator.
+
+---
+
+## 9. Implementation-ready component model
+
+### 9.1 Components
+
+```text
+TvRescueHome
+├── TvHeader
+├── RescueStage
+│   ├── OrbitCanvas
+│   ├── RescueCore
+│   ├── OrbitProcessNode × 6
+│   └── OrbitConnectorLayer
+├── IntentPanel
+├── RunStatusRail
+├── UtilityRail
+└── LiveStatusAnnouncer
+```
+
+### 9.2 Process state
+
+```ts
+type ProcessStatus =
+  | "idle"
+  | "focused"
+  | "queued"
+  | "pulling-in"
+  | "active"
+  | "waiting-for-user"
+  | "complete"
+  | "skipped"
+  | "unavailable";
+
+type RescueProcess = {
+  id: "health" | "own-files" | "system-cache" | "apps" | "restart" | "updates";
+  labelEn: string;
+  labelAr: string;
+  icon: string;
+  status: ProcessStatus;
+  progress?: number;
+  detailEn?: string;
+  detailAr?: string;
+  value?: string;
+  orbitIndex: number;
+};
+```
+
+### 9.3 Animation state machine
+
+```text
+IDLE
+  ↓ Select
+PREPARING_ORBIT
+  ↓ 180ms
+PROCESS_PULL_IN
+  ↓ 360ms
+CENTER_ACTIVE
+  ├─ success → CENTER_COMPLETE → NODE_RETURN → NEXT_PROCESS / RESULT
+  ├─ user action → CENTER_WAITING → SETTINGS_HANDOFF → RETURN_RESULT
+  ├─ unavailable → CENTER_UNAVAILABLE → NODE_RETURN → NEXT_PROCESS / RESULT
+  └─ cancel → CENTER_CANCELLED → NODE_RETURN → IDLE
+```
+
+Keep the animation state separate from the maintenance/action state. A slow API call must not block the UI thread, and an animation must not claim success before the action result exists.
+
+### 9.4 Performance rules
+
+- Use transform/opacity animations where possible.
+- Prefer native Compose animation primitives or Reanimated-style shared values if the implementation is React Native prototype-only.
+- Avoid per-frame React state updates.
+- Keep orbit connectors in one drawing layer.
+- Do not render dozens of particles; maximum 6 lightweight particles for the own-files effect.
+- Pause decorative orbit motion when the screen is not focused or when reduced motion is enabled.
+- Keep the first frame static and useful; animation is enhancement, not required content.
+
+---
+
+## 10. Revised acceptance criteria
+
+The redesigned home screen is ready for implementation review when:
+
+- A first-time viewer can identify the Rescue Core and the main action within 2 seconds.
+- The center circle is the single strongest visual object.
+- The current process physically moves into the center and has a clear active state.
+- The user can understand the current process without watching the animation.
+- The right status rail mirrors the orbit for non-visual and low-vision users.
+- English and Arabic have comparable readability and no clipping at 1280×720 or 1920×1080.
+- Every state is conveyed with text, icon, shape, and optional color—not color alone.
+- D-pad focus order is deterministic and visible.
+- Reduced-motion mode removes travel/rotation but preserves progress and completion feedback.
+- No animation flashes more than three times per second or blocks a real system action.
+- A return from Android Settings restores the correct process and result state.
+- The screen remains understandable if metrics are unavailable or a process is skipped.
+
+---
+
+## 11. High-end polish checklist
+
+Use these details to make the experience feel premium without reducing clarity:
+
+- A slow, almost imperceptible idle halo breathing behind the center icon; disable in reduced motion.
+- A thin brass “energy track” connecting the active node to the center during Pull-In.
+- A small label chip attached to the active center ring, not floating far away.
+- Completion check drawn once, followed by a short mint halo bloom.
+- A subtle depth shift: active node moves 8 px toward the viewer before traveling inward.
+- A single soft completion chime with a mute setting.
+- No confetti, no fake particle explosion, no endless spinner, no pulsing red warning.
+- Use a calm 240 ms breathing pause before each next process so the user can register the result.
+
+The defining feeling should be:
+
+> **“I pressed one button, I saw exactly what TV Rescue did, and I know what to do next.”**

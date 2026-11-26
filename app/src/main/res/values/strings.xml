@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Rescue</string>
+    <string name="brand_lockup_title">TV RESCUE</string>
+    <string name="brand_subtitle_discovery">RAM Cleaner &amp; TV Performance Assistant</string>
+    <string name="brand_promise">One calm place to get your TV back to normal.</string>
+    <string name="status_tv_ready">TV READY</string>
+    <string name="lang_quick_toggle_label">EN / ع</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_deep_scan">Deep Scan</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_storage">Storage</string>
+    <string name="nav_restart">Restart</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_back">Back</string>
+    <string name="nav_menu">Tools &amp; Menu</string>
+    <string name="home_quick_tools_title">QUICK TOOLS</string>
+
+    <!-- Home Screen -->
+    <string name="hero_title">TV FEELS SLOW?</string>
+    <string name="hero_subtitle">Close background apps, reclaim RAM, and clear clutter in one click.</string>
+    <string name="rescue_my_tv">RESCUE MY TV</string>
+    <string name="hero_helper">Close background apps, measure reclaimed RAM, and clean temporary files.</string>
+
+    <string name="symptom_section_title">WHAT IS HAPPENING ON YOUR TV?</string>
+    <string name="symptom_slow_tv">TV feels slow</string>
+    <string name="symptom_slow_tv_desc">Menus lag or playback stutters after days of use.</string>
+    <string name="symptom_frozen_app">An app is frozen</string>
+    <string name="symptom_frozen_app_desc">One streaming app hangs, buffers, or crashes.</string>
+    <string name="symptom_unresponsive_tv">TV is not responding</string>
+    <string name="symptom_unresponsive_tv_desc">Remote input stalls or HDMI/audio locks up.</string>
+
+    <!-- Winged Eagle Home Stage -->
+    <string name="home_wing_ram_title">RAM CLEAR</string>
+    <string name="home_wing_ram_used">%1$d%% Used</string>
+    <string name="home_wing_ram_cleaning">Reclaiming RAM…</string>
+    <string name="home_wing_ram_cleaning_pct">Reclaiming RAM · %1$d%%</string>
+    <string name="home_wing_cache_title">CACHE CLEAN</string>
+    <string name="home_wing_cache_free">%1$s Free</string>
+    <string name="home_wing_cache_cleaning">Cleaning temp cache…</string>
+    <string name="home_wing_cache_cleaning_pct">Cleaning cache · %1$d%%</string>
+    <string name="home_wing_progress_semantics">%1$s in progress</string>
+    <string name="home_wing_apps_title">ACTIVE APPS</string>
+    <string name="home_wing_apps_running">%1$d Active</string>
+    <string name="home_wing_apps_unstopped">%1$d Unstopped · Usage Off</string>
+    <string name="home_wing_apps_needs_usage">Grant Usage Access</string>
+    <string name="home_wing_apps_clear">0 Active</string>
+    <string name="home_wing_scan_title">DEEP SCAN</string>
+    <string name="home_wing_scan_idle">Hardware &amp; Cache Audit</string>
+    <string name="home_wing_scan_needed">Attention Needed</string>
+    <string name="home_start_rescue_title">START TV RESCUE</string>
+    <string name="home_start_rescue_desc">Close background apps, clean temp clutter, and reclaim live memory.</string>
+
+    <!-- Thermal States -->
+    <string name="thermal_cool">Normal</string>
+    <string name="thermal_light">Warm</string>
+    <string name="thermal_moderate">Elevated</string>
+    <string name="thermal_severe">Hot</string>
+    <string name="thermal_critical">Critical Heat</string>
+    <string name="thermal_unavailable">Unavailable</string>
+
+    <!-- Health Panel -->
+    <string name="health_memory">MEMORY</string>
+    <string name="health_storage">STORAGE</string>
+    <string name="health_last_rescue">LAST RESCUE</string>
+    <string name="health_capability_mode">CAPABILITY MODE</string>
+    <string name="health_headroom_format">%1$s free of %2$s</string>
+    <string name="health_threshold_margin">Low-memory threshold: %1$s</string>
+    <string name="health_low_ram_badge">LOW-RAM TV HARDWARE</string>
+    <string name="health_never_run">No rescue run yet</string>
+    <string name="footer_trust_line">No account · Works offline · No background service</string>
+
+    <!-- Pressure Bands -->
+    <string name="pressure_healthy">Healthy headroom</string>
+    <string name="pressure_elevated">Elevated pressure</string>
+    <string name="pressure_critical">High reclaim pressure</string>
+    <string name="pressure_unavailable">Not available on this TV</string>
+
+    <!-- Capability Modes -->
+    <string name="cap_standard_tv">STANDARD TV MODE</string>
+    <string name="cap_system_storage">SYSTEM STORAGE ACTION AVAILABLE</string>
+    <string name="cap_managed_device">MANAGED DEVICE MODE</string>
+    <string name="cap_advanced_disabled">ADVANCED ACCESS NOT ENABLED</string>
+
+    <!-- Rescue Routine Steps -->
+    <string name="rescue_screen_title">TV RESCUE ROUTINE</string>
+    <string name="rescue_step_1">CHECKING DEVICE HEALTH</string>
+    <string name="rescue_step_2">CLEANING TV RESCUE TEMPORARY FILES</string>
+    <string name="rescue_step_3">CHECKING STORAGE ACTIONS</string>
+    <string name="rescue_step_4">OPENING APP RECOVERY</string>
+    <string name="rescue_step_5">CHOOSING THE NEXT SAFE STEP</string>
+
+    <string name="clean_own_cache">Clean TV Rescue temporary files</string>
+    <string name="cleaned_bytes_result">%1$s cleaned</string>
+    <string name="cleaned_zero_note">Own disk cache cleared (disk storage only, not RAM).</string>
+
+    <!-- Step Statuses -->
+    <string name="status_running">RUNNING</string>
+    <string name="status_done">DONE</string>
+    <string name="waiting_for_user">WAITING FOR YOU</string>
+    <string name="not_available_on_tv">Not available on this TV</string>
+    <string name="status_skipped">SKIPPED</string>
+    <string name="status_failed_safe">UNAVAILABLE SAFELY</string>
+
+    <!-- Provenance Tags -->
+    <string name="prov_automatic">Completed automatically by TV Rescue</string>
+    <string name="prov_system">Started via Android system screen</string>
+    <string name="prov_user">Waiting for your confirmation in Android</string>
+    <string name="prov_unavailable">Unavailable on current TV tier</string>
+
+    <!-- Result Cards -->
+    <string name="result_recovered_title">YOUR TV IS READY</string>
+    <string name="result_recovered_body">TV Rescue checked live device signals, cleaned its own temporary cache, and confirmed healthy headroom.</string>
+    <string name="result_system_cache_title">ANDROID CAN CLEAR APP CACHES</string>
+    <string name="result_system_cache_body">Your TV supports Android’s system-mediated cache dialog or Storage Manager to safely reclaim app cache space.</string>
+    <string name="result_frozen_app_title">ONE APP MAY NEED ATTENTION</string>
+    <string name="result_frozen_app_body">Select the affected app to open Android App Info, then choose Force stop or Clear cache.</string>
+    <string name="result_restart_title">A RESTART IS THE NEXT BEST STEP</string>
+    <string name="result_restart_body">Memory headroom or direct-reclaim pressure remains elevated. A clean system restart refreshes kernel memory and stalled services.</string>
+    <string name="result_power_cycle_title">USE A FULL POWER CYCLE</string>
+    <string name="result_power_cycle_body">Unplug the TV or streaming device for one minute, reconnect it, then press Power.</string>
+
+    <!-- Actions / CTAs -->
+    <string name="open_system_cleanup">OPEN SYSTEM CLEANUP</string>
+    <string name="open_app_controls">OPEN APP CONTROLS</string>
+    <string name="show_restart_steps">SHOW RESTART STEPS</string>
+    <string name="run_rescue_again">RUN RESCUE AGAIN</string>
+    <string name="back_to_home">RETURN HOME</string>
+    <string name="cancel_action">CANCEL</string>
+    <string name="continue_to_android">OPEN ANDROID CONTROLS</string>
+
+    <!-- Before / After Delta -->
+    <string name="delta_card_title">BEFORE VS. AFTER CHECK</string>
+    <string name="delta_memory_change">Memory headroom delta: %1$s</string>
+    <string name="delta_storage_change">Free storage delta: %1$s</string>
+    <string name="delta_visited_system">Returned from Android system controls — telemetry refreshed.</string>
+    <string name="delta_no_change_hint">No measurable RAM change detected yet — a full TV restart is recommended if lag continues.</string>
+
+    <!-- Apps Needing Attention -->
+    <string name="apps_screen_title">TV APPS</string>
+    <string name="apps_screen_subtitle">Select an app to stop it or clear its cache.</string>
+    <string name="filter_all_apps">All Apps</string>
+    <string name="filter_streaming">Streaming</string>
+    <string name="filter_games">Games</string>
+    <string name="filter_recent">Recent</string>
+    <string name="apps_empty_title">No matching apps found</string>
+    <string name="apps_empty_body">No user apps match this filter. Try All Apps or open Android Apps.</string>
+    <string name="apps_empty_active_title">No active apps running</string>
+    <string name="apps_empty_active_body">All user apps are stopped. Switch to All Apps to view every installed app.</string>
+    <string name="apps_show_all_cta">SHOW ALL APPS</string>
+    <string name="apps_usage_access_banner_title">Usage Access Off — Showing Unstopped Apps</string>
+    <string name="apps_usage_access_banner_body">Enable Usage Access to see live running apps and cache sizes.</string>
+    <string name="apps_usage_access_cta">GRANT ACCESS</string>
+    <string name="apps_status_live">Running</string>
+    <string name="apps_status_usage_active">Active</string>
+    <string name="apps_status_recent">Recent</string>
+    <string name="apps_status_unstopped">Unstopped</string>
+    <string name="apps_status_force_stopped">Stopped</string>
+    <string name="apps_cache_data_format">Cache %1$s · Data %2$s</string>
+    <string name="apps_usage_today_format">Active today: %1$s</string>
+    <string name="app_pre_handoff_title">APP ACTIONS</string>
+    <string name="app_pre_handoff_body">Open Android App Settings to force stop a frozen app or clear cache safely.</string>
+    <string name="app_step_1_hint">1. Select Force stop if frozen</string>
+    <string name="app_step_2_hint">2. Select Clear cache</string>
+    <string name="app_step_3_hint">3. Press Back to return</string>
+    <string name="intent_unavailable_fallback">App Info is blocked on this TV. Open Settings → Apps on your remote.</string>
+    <string name="open_all_apps_settings">ALL ANDROID APPS</string>
+
+    <!-- Storage Screen -->
+    <string name="storage_screen_title">TV STORAGE &amp; CACHE RELIEF</string>
+    <string name="storage_screen_subtitle">Low storage slows Android TV indexing, app launches, and streaming buffers.</string>
+    <string name="storage_own_cache_label">TV Rescue Temporary Files</string>
+    <string name="storage_allocatable_label">System Reclaimable Cache</string>
+    <string name="storage_manage_cta">OPEN TV STORAGE SETTINGS</string>
+    <string name="storage_clear_all_cta">LAUNCH SYSTEM CLEAR CACHE DIALOG</string>
+    <string name="storage_unavailable_fallback">TV Storage settings could not be opened directly on this OEM. Open TV Settings → System → Storage manually.</string>
+
+    <!-- Restart & Power Cycle Screen -->
+    <string name="restart_screen_title">RESTART &amp; SYSTEM UPDATES</string>
+    <string name="restart_screen_subtitle">Consumer apps cannot silently reboot Android TV. Use these official paths safely.</string>
+    <string name="restart_guide_title">STANDARD REMOTE RESTART</string>
+    <string name="restart_step_1">1. Open TV Settings or hold the remote Power button for 3 seconds.</string>
+    <string name="restart_step_2">2. Choose System → Restart (or About → Restart on some OEMs).</string>
+    <string name="restart_step_3">3. Wait up to 45 seconds for the home screen to stabilize.</string>
+    <string name="power_cycle_guide_title">60-SECOND FULL POWER CYCLE</string>
+    <string name="power_cycle_step_1">1. Unplug the TV or streaming box power cable from the wall.</string>
+    <string name="power_cycle_step_2">2. Wait 60 full seconds so memory and HDMI/CEC states drain.</string>
+    <string name="power_cycle_step_3">3. Reconnect power and press the Power button once.</string>
+    <string name="open_device_settings">OPEN TV SETTINGS</string>
+    <string name="open_play_updates">OPEN PLAY STORE</string>
+    <string name="restart_now_cta">RESTART TV NOW</string>
+    <string name="restart_confirm_title">Confirm TV Restart?</string>
+    <string name="restart_confirm_body">Restarting clears stalled kernel memory, audio/HDMI locks, and persistent background services. Confirm to restart directly or open the Android TV system restart menu.</string>
+    <string name="restart_confirm_cta">CONFIRM RESTART</string>
+    <string name="restart_cancel_cta">CANCEL</string>
+    <string name="restart_direct_triggered_notice">System restart command sent to Android TV.</string>
+    <string name="settings_intent_unavailable">Direct settings shortcut is restricted on this TV. Press the Settings gear button on your remote.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">LOCAL RESCUE HISTORY</string>
+    <string name="history_screen_subtitle">Stored offline on this TV only. No cloud sync or tracking.</string>
+    <string name="history_empty_title">No rescue runs recorded yet</string>
+    <string name="history_empty_body">Run Rescue My TV from Home to record measurements, cleaned temporary files, and verified actions.</string>
+    <string name="history_clear_cta">CLEAR LOCAL HISTORY</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">PREFERENCES &amp; DIAGNOSTICS</string>
+    <string name="settings_screen_subtitle">Configure display language, accessibility options, and review real system readiness.</string>
+    <string name="settings_language_label">Display Language</string>
+    <string name="settings_lang_system">Device Default</string>
+    <string name="settings_lang_en">English (LTR)</string>
+    <string name="settings_lang_ar">العربية (RTL)</string>
+    <string name="settings_diagnostics_note">All telemetry, memory counts, thermal status, and app lists are read live from this Android TV device.</string>
+
+    <!-- Live Diagnostics & Interactive Rescue Details -->
+    <string name="refresh_telemetry">Refresh Live Check</string>
+    <string name="refreshing_telemetry">Refreshing…</string>
+    <string name="dismiss_feedback">Dismiss</string>
+    <string name="step1_detail_format">RAM %1$s free · Storage %2$s free</string>
+    <string name="step1_detail_trimmed"> · Trimmed %1$d cached thumbnails</string>
+    <string name="step2_detail_cleaned">Scanned %1$d cache entries · Removed %2$s</string>
+    <string name="step2_detail_already_clean">Scanned %1$d cache entries · 0 B temporary files to delete</string>
+    <string name="step3_detail_clear_all">%1$s reclaimable cache · Open Storage to clear system cache</string>
+    <string name="step3_detail_manage_allocatable">%1$s reclaimable · TV Storage settings ready</string>
+    <string name="step3_detail_manage_ready">%1$s free · TV Storage settings ready</string>
+    <string name="step4_detail_apps_ready">%1$d apps checked · Ready for Force stop if sticky</string>
+    <string name="step4_detail_no_apps">No running user apps left active</string>
+    <string name="step4_detail_power_cycle">Skipped — TV is unresponsive; follow full power cycle</string>
+    <string name="result_diagnostics_summary">Scanned %1$d temp entries · %2$s reclaimable system cache · %3$d TV apps</string>
+    <string name="result_quick_apps_title">TOP APPS FOR FORCE STOP OR CACHE CLEAR</string>
+    <string name="app_footprint_format">APK %1$s</string>
+    <string name="app_user_tag">User App</string>
+    <string name="app_system_tag">System</string>
+    <string name="nav_expand">Menu</string>
+
+    <!-- Real-Time Progress Status Messages -->
+    <string name="progress_phase_badge">PROCESS %1$d OF %2$d</string>
+    <string name="progress_analyzing_memory">Measuring reclaimed RAM &amp; headroom…</string>
+    <string name="progress_clearing_cache">Cleaning TV Rescue temporary files…</string>
+    <string name="progress_clearing_cache_item">Cleaning files (%1$d scanned · %2$s)…</string>
+    <string name="progress_probing_storage">Checking TV internal storage &amp; cache options…</string>
+    <string name="progress_scanning_apps">Closing background apps &amp; reclaiming RAM…</string>
+    <string name="progress_scanning_app_item">Scanning apps (%1$d/%2$d): %3$s…</string>
+    <string name="progress_finalizing">Checking system tools &amp; restart advice…</string>
+    <string name="progress_complete">Done — verified RAM &amp; storage check</string>
+    <string name="progress_counter_files">%1$d files scanned</string>
+    <string name="progress_counter_cleaned">%1$s cleaned</string>
+    <string name="progress_counter_active_apps">%1$d active apps</string>
+
+    <!-- Core Action 1 & 2: Close Running Apps + Clear Cache -->
+    <string name="close_all_active_apps">CLOSE RUNNING APPS (%1$d)</string>
+    <string name="close_all_active_apps_empty">MANAGE TV APPS</string>
+    <string name="apps_close_bg_now">CLOSE BACKGROUND APPS</string>
+    <string name="clear_cache_now">CLEAR OWN FILES</string>
+    <string name="filter_active_apps">Active</string>
+    <string name="app_status_active">Active</string>
+    <string name="app_status_stopped">Stopped</string>
+    <string name="history_trim_signaled">%1$d Trim sent</string>
+    <string name="queue_header">STICKY APP RECOVERY (%1$d OF %2$d)</string>
+    <string name="queue_instruction">Android controls the final Force stop for persistent app %1$s. Return here when done.</string>
+    <string name="queue_open_app_cta">OPEN APP CONTROLS: %1$s</string>
+    <string name="queue_skip_cta">SKIP APP</string>
+    <string name="queue_finish_cta">DONE</string>
+    <string name="queue_complete_title">ALL STICKY APPS REVIEWED</string>
+    <string name="queue_complete_body">Reviewed %1$d apps · Verified RAM change: %2$s</string>
+    <string name="queue_last_app_delta">Last app RAM delta: %1$s · Cumulative: %2$s</string>
+    <string name="queue_transparency_note">Background apps are closed automatically; Android requires confirmation only to Force stop sticky foreground apps.</string>
+
+    <!-- Center Rescue Core & 6-Node Orbital Spec -->
+    <string name="splash_logo_tagline">One-Click App Closure, RAM Reclaim &amp; TV Recovery</string>
+    <string name="idle_core_title">READY TO RESCUE</string>
+    <string name="hub_tap_to_scan">Press Select to close &amp; reclaim</string>
+    <string name="hub_scanning_badge">RESCUING</string>
+    <string name="hub_optimized_title">DONE</string>
+    <string name="current_run_header">CURRENT RUN</string>
+    <string name="ready_works_offline">READY · WORKS OFFLINE</string>
+    <string name="footer_works_offline">Works offline</string>
+
+    <!-- 6 Canonical Orbit Process Nodes (Close Apps & Reclaim RAM First) -->
+    <string name="orbit_step_apps">Close Apps</string>
+    <string name="orbit_step_ram">RAM Reclaim</string>
+    <string name="orbit_step_health">RAM Check</string>
+    <string name="orbit_step_own_files">Own Files</string>
+    <string name="orbit_step_system_cache">TV Storage</string>
+    <string name="orbit_step_restart">Restart</string>
+    <string name="orbit_step_updates">System Info</string>
+
+    <!-- Legacy aliases kept for compatibility -->
+    <string name="orbit_step_memory">RAM Check</string>
+    <string name="orbit_step_cache">Own Files</string>
+    <string name="orbit_step_storage">TV Storage</string>
+    <string name="orbit_step_verify">System Info</string>
+
+    <!-- Active / Confirmation / Complete Copy Map -->
+    <string name="close_apps_active_title">CLOSING BACKGROUND APPS</string>
+    <string name="ram_reclaim_active_title">RECLAIMING &amp; MEASURING RAM</string>
+    <string name="health_active_title">MEASURING RECLAIMED RAM</string>
+    <string name="own_files_active_title">CLEANING TV RESCUE FILES</string>
+    <string name="tv_storage_active_title">CHECKING TV STORAGE</string>
+    <string name="own_files_done_summary">%1$s of TV Rescue files cleaned</string>
+    <string name="own_files_feedback_cleaned">Own Files: %1$s of temporary cache cleaned (%2$d files).</string>
+    <string name="own_files_feedback_already_clean">Own Files checked (%1$d files scanned): already clean (0 B).</string>
+    <string name="system_cleanup_available">System cleanup available</string>
+    <string name="apps_active_title">CLOSING BACKGROUND APPS</string>
+    <string name="restart_checking_title">CHECKING RESTART ADVICE</string>
+    <string name="updates_checking_title">CHECKING SYSTEM TOOLS</string>
+    <string name="android_confirmation_title">ANDROID CONFIRMATION</string>
+    <string name="android_confirmation_detail">Choose Force stop or Clear cache in Android, then return here.</string>
+    <string name="waiting_for_your_confirmation">Waiting for your confirmation</string>
+    <string name="updates_ready_detail">TV Settings &amp; Play Store available</string>
+    <string name="system_info_minimal_detail">On-device rescue tools ready</string>
+    <string name="restart_not_needed">Not needed right now</string>
+    <string name="restart_advised_badge">Advised</string>
+
+    <string name="progress_closing_app_item">Sending trim signal (%1$d/%2$d): %3$s…</string>
+    <string name="step_apps_closed_detail">Trim sent to %1$d apps · %2$d active/unstopped need Force stop</string>
+    <string name="ram_reclaimed_detail">%1$s RAM delta · %2$s free</string>
+    <string name="result_closed_summary">Trim signaled: %1$d · +%2$s RAM · %3$s cleaned</string>
+    <string name="force_stop_remaining_cta">FORCE-STOP UNSTOPPED APPS (%1$d)</string>
+    <string name="perm_section_title">SYSTEM PERMISSIONS &amp; CAPABILITIES</string>
+    <string name="perm_kill_bg">Background Process Control</string>
+    <string name="perm_usage_stats">App Usage Access (Recent Running Detection)</string>
+    <string name="perm_grant_usage_cta">GRANT USAGE ACCESS</string>
+    <string name="perm_granted">Active</string>
+    <string name="perm_optional">Not Granted</string>
+
+    <!-- Accessibility Settings & Semantics -->
+    <string name="settings_accessibility_title">READABILITY &amp; MOTION</string>
+    <string name="settings_reduce_motion">Reduce Motion</string>
+    <string name="settings_reduce_motion_desc">Replaces orbital travel and pulse effects with calm crossfades while keeping progress and checkmarks.</string>
+    <string name="settings_large_text">Large Text Mode</string>
+    <string name="settings_large_text_desc">Increases labels and helper text size for ten-foot readability.</string>
+    <string name="settings_mute_chime">Mute Completion Tone</string>
+    <string name="settings_mute_chime_desc">Silences the soft audio cue when a rescue check finishes.</string>
+    <string name="orbit_node_semantics">%1$s, process %2$d of 6, %3$s</string>
+    <string name="announce_health_complete">RAM reclamation check complete.</string>
+    <string name="announce_close_apps_complete">Background apps closed.</string>
+    <string name="announce_own_files_complete">Own files cleanup complete.</string>
+    <string name="announce_android_confirmation">Android confirmation required.</string>
+    <string name="announce_rescue_done">Rescue complete.</string>
+
+    <!-- Deep Scan Audit Screen & Rescue Health Summary -->
+    <string name="deep_scan_title">DEEP HARDWARE &amp; STORAGE AUDIT</string>
+    <string name="deep_scan_subtitle">Forensic kernel /proc/meminfo, ZRAM swap, per-app cache sizes, CPU load, and thermal headroom.</string>
+    <string name="deep_scan_running_title">Running 4-phase forensic audit…</string>
+    <string name="deep_scan_phase_kernel">Phase 1/4: Inspecting Linux /proc/meminfo, ZRAM swap &amp; CPU load…</string>
+    <string name="deep_scan_phase_apps">Phase 2/4: Auditing app caches, data &amp; stopped flags (%1$d/%2$d)…</string>
+    <string name="deep_scan_phase_storage">Phase 3/4: Measuring storage quotas &amp; OS-reserved blocks…</string>
+    <string name="deep_scan_phase_thermal">Phase 4/4: Correlating thermal headroom &amp; hardware bottlenecks…</string>
+    <string name="deep_scan_complete_announce">Deep scan audit complete.</string>
+    <string name="deep_scan_score_label">DEVICE HEALTH SCORE</string>
+    <string name="deep_scan_rescan">RUN DEEP AUDIT AGAIN</string>
+    <string name="deep_scan_mem_card">KERNEL MEMORY &amp; ZRAM SWAP</string>
+    <string name="deep_scan_thermal_card">CPU LOAD, THERMAL &amp; HARDWARE</string>
+    <string name="deep_scan_storage_card">PARTITIONS &amp; APP CACHES</string>
+    <string name="deep_scan_consumers_card">PER-APP CACHE &amp; ACTIVITY AUDIT</string>
+    <string name="deep_scan_findings_title">FORENSIC FINDINGS &amp; DEEP REMEDIATION</string>
+    <string name="deep_scan_no_issues">All audited kernel, thermal, and storage subsystems are healthy.</string>
+    <string name="deep_scan_hw_summary">%1$s · %2$s · %3$d Cores</string>
+    <string name="deep_scan_cpu_load_label">CPU Load (1m / 5m): %1$s / %2$s</string>
+    <string name="deep_scan_kernel_cache_label">Page Cache: %1$s · Slab: %2$s</string>
+    <string name="deep_scan_swap_label">ZRAM Swap: %1$s / %2$s used</string>
+    <string name="deep_scan_thermal_headroom">Thermal Headroom: %1$d%%</string>
+    <string name="deep_scan_reserved_storage">OS Reserved Blocks: %1$s</string>
+    <string name="deep_scan_total_app_cache">Audited App Caches: %1$s</string>
+    <string name="deep_scan_cache_usage_prompt">Grant Usage Access to read exact per-app Cache MB &amp; Data MB via StorageStatsManager.</string>
+    <string name="deep_scan_open_app_cta">MANAGE</string>
+    <string name="deep_scan_uptime_label">System Uptime: %1$s</string>
+    <string name="deep_scan_processes_label">Visible Processes: %1$d</string>
+    <string name="deep_scan_memory_class">VM Heap Limit: %1$d MB</string>
+    <string name="deep_scan_powersave_on">Power Save: Active</string>
+    <string name="deep_scan_powersave_off">Power Save: Standard</string>
+    <string name="deep_scan_cache_quota">System Cache Quota: %1$s</string>
+    <string name="deep_scan_finding_mem_critical_title">Critical Low Memory Headroom</string>
+    <string name="deep_scan_finding_mem_elevated_title">Elevated Memory Pressure</string>
+    <string name="deep_scan_finding_mem_healthy_title">Healthy RAM Headroom</string>
+    <string name="deep_scan_finding_mem_detail">%1$s free out of %2$s total system RAM</string>
+    <string name="deep_scan_finding_swap_title">High ZRAM / Compressed Swap Usage</string>
+    <string name="deep_scan_finding_swap_detail">%1$s of %2$s ZRAM swap is occupied. Force-stopping unstopped apps or restarting relieves paging lag.</string>
+    <string name="deep_scan_finding_page_cache_title">Linux Page Cache &amp; Kernel Slab</string>
+    <string name="deep_scan_finding_page_cache_detail">%1$s in file page cache and %2$s in reclaimable kernel slab buffers.</string>
+    <string name="deep_scan_finding_cache_hog_title">Heavy App Cache Detected</string>
+    <string name="deep_scan_finding_cache_hog_detail">%1$s holds %2$s of app cache. Open App Controls and tap Clear cache.</string>
+    <string name="deep_scan_finding_uptime_title">Extended Uptime Without Reboot</string>
+    <string name="deep_scan_finding_uptime_detail">TV uptime is %1$s. A clean restart resets long-running system daemons and audio/HDMI buffers.</string>
+    <string name="deep_scan_finding_thermal_title">Elevated Device Temperature</string>
+    <string name="deep_scan_finding_thermal_detail">Android thermal sensor reports elevated operating heat. Force-stopping heavy apps or restarting helps cool the SoC.</string>
+    <string name="deep_scan_finding_storage_title">Low Internal Storage Space</string>
+    <string name="deep_scan_finding_storage_detail">Only %1$s free storage remaining. Low free space degrades streaming buffers and TV indexing.</string>
+    <string name="deep_scan_finding_own_cache_title">Temporary Cache Files Found</string>
+    <string name="deep_scan_finding_own_cache_detail">%1$s across %2$d temporary files can be cleared immediately.</string>
+    <string name="deep_scan_finding_usage_title">Usage Access Required for Deep App Audit</string>
+    <string name="deep_scan_finding_usage_detail">Grant Usage Access to unlock exact per-app Cache MB, Data MB, and live active-app history.</string>
+    <string name="deep_scan_action_close_apps">INSPECT ACTIVE &amp; UNSTOPPED</string>
+    <string name="deep_scan_action_clean_cache">CLEAN TEMP FILES</string>
+    <string name="deep_scan_action_open_top_app">CLEAR APP CACHE</string>
+    <string name="deep_scan_action_restart">RESTART TV</string>
+
+    <string name="rescue_health_summary_title">DEVICE HEALTH IMPACT</string>
+    <string name="rescue_before_after_ram">RAM Free: %1$s → %2$s</string>
+    <string name="rescue_thermal_status">Temp: %1$s</string>
+    <string name="rescue_storage_status">Storage Free: %1$s</string>
+
+    <!-- MVP + v1.1 Navigation & Capability Tiers -->
+    <string name="nav_network">Network &amp; DNS</string>
+    <string name="nav_tweaks">Speed-Up Tweaks</string>
+    <string name="nav_bloatware">Bloatware</string>
+    <string name="nav_tier_setup">Power Tier</string>
+    <string name="home_health_score_chip">Score %1$d%%</string>
+
+    <string name="tier_0_badge">Tier 0 · Standard</string>
+    <string name="tier_1_badge">Tier 1 · Privileged Shell</string>
+    <string name="tier_2_badge">Tier 2 · Root / Owner</string>
+    <string name="tier_setup_short_cta">Unlock Tier 1</string>
+    <string name="tier_setup_screen_title">CAPABILITY TIERS &amp; PRIVILEGED SHELL</string>
+    <string name="tier_setup_screen_subtitle">Detect hardware privileges and unlock Shizuku or Wireless ADB shell controls.</string>
+    <string name="tier_reprobe_cta">Re-probe Tier</string>
+    <string name="tier_shizuku_header">SHIZUKU BINDER IPC</string>
+    <string name="tier_shizuku_desc">Uses Shizuku when installed and running on this TV to execute force-stop, app disable, cache trim, and scale settings without root.</string>
+    <string name="tier_open_shizuku_cta">Open Shizuku</string>
+    <string name="tier_unlock_matrix_header">WHAT TIER 1 UNLOCKS</string>
+    <string name="tier_unlock_matrix_body">• True force-stop on heavy background apps\n• Global system cache trim (pm trim-caches)\n• Reversible OEM bloatware disable &amp; restore\n• Private DNS &amp; 0.5x / Off animation scales</string>
+    <string name="tier_adb_header">WIRELESS ADB LOOPBACK (127.0.0.1)</string>
+    <string name="tier_adb_desc">Enable Wireless debugging or Network ADB in TV Developer Options, then discover or connect locally.</string>
+    <string name="tier_adb_selected_port">Selected Port: %1$d</string>
+    <string name="tier_adb_discover_cta">Auto-Discover</string>
+    <string name="tier_adb_disconnect_cta">Disconnect ADB</string>
+    <string name="tier_adb_connect_cta">Connect ADB Loopback</string>
+
+    <!-- Honest 5s Settle Tracking & Protected Apps -->
+    <string name="rescue_restarted_settle_note">%1$d app(s) auto-restarted after 5s</string>
+    <string name="protected_reason_self">TV Rescue core</string>
+    <string name="protected_reason_launcher">TV Home Launcher</string>
+    <string name="protected_reason_ime">Remote / Keyboard IME</string>
+    <string name="protected_reason_play_services">Google Play Core</string>
+    <string name="protected_reason_tv_core">Android TV Subsystem</string>
+    <string name="protected_reason_drm">Widevine DRM</string>
+    <string name="protected_reason_active_media">Active Media Playback</string>
+    <string name="protected_reason_user_pinned">Pinned by You</string>
+    <string name="apps_pss_format">Process RAM (PSS): %1$s</string>
+    <string name="apps_protected_badge">Protected</string>
+    <string name="apps_tier1_forcestop_cta">FORCE-STOP (TIER 1)</string>
+    <string name="apps_tier1_restrict_cta">RESTRICT BG</string>
+    <string name="apps_protect_cta">KEEP PROTECTED</string>
+    <string name="apps_unprotect_cta">UNPIN PROTECTION</string>
+
+    <!-- Storage Breakdown, SAF Cleaner & Unused Apps -->
+    <string name="storage_cat_apps">Apps &amp; Data</string>
+    <string name="storage_cat_cache">App Cache</string>
+    <string name="storage_cat_system_other">System &amp; Media</string>
+    <string name="storage_cat_free">Available Free</string>
+    <string name="storage_below_20_banner">Low Storage: Only %1$d%% Free (&lt;20%% target)</string>
+    <string name="storage_breakdown_header">STORAGE BREAKDOWN</string>
+    <string name="storage_tier1_trim_cta">TRIM SYSTEM CACHES (TIER 1)</string>
+    <string name="storage_saf_header">PLAY-SAFE FOLDER JUNK SCANNER (SAF)</string>
+    <string name="storage_saf_idle">Pick Downloads or a shared TV folder to scan leftover APKs, .tmp/.log files, and empty directories.</string>
+    <string name="storage_saf_summary">Folder: %1$s · APKs: %2$d · Temp/Logs: %3$d · Empty Dirs: %4$d · Reclaimable: %5$s</string>
+    <string name="storage_saf_pick_cta">PICK FOLDER</string>
+    <string name="storage_saf_delete_cta">DELETE JUNK (%1$d)</string>
+    <string name="storage_unused_apps_header">UNUSED APPS (UNINSTALL TO FREE SPACE)</string>
+    <string name="storage_days_unused">%1$dd unused</string>
+    <string name="storage_no_recent_use">No recent use</string>
+    <string name="storage_uninstall_cta">UNINSTALL</string>
+
+    <!-- Weighted Health Dashboard & Priority Recommendations -->
+    <string name="deep_scan_weighted_title">WEIGHTED HEALTH SCORE: %1$d/100</string>
+    <string name="weight_storage">Storage 30%%: %1$d</string>
+    <string name="weight_background">BG Load 25%%: %1$d</string>
+    <string name="weight_ram_psi">RAM/PSI 15%%: %1$d</string>
+    <string name="weight_thermal">Thermal 10%%: %1$d</string>
+    <string name="weight_uptime">Uptime 10%%: %1$d</string>
+    <string name="weight_network">Network 10%%: %1$d</string>
+    <string name="deep_scan_psi_label">Kernel PSI Pressure (some / full 10s): %.2f%% / %.2f%%</string>
+    <string name="deep_scan_recommendations_title">PRIORITIZED RECOMMENDATIONS</string>
+    <string name="rec_storage_low_title">Storage headroom below 20% target</string>
+    <string name="rec_storage_low_detail">Only %1$d%% free (%2$s). Target is ≥20%% free storage for smooth TV buffering.</string>
+    <string name="rec_impact_high">High Impact</string>
+    <string name="rec_impact_medium">Medium Impact</string>
+    <string name="rec_action_open_storage">OPEN STORAGE</string>
+    <string name="rec_bg_apps_title">Heavy background &amp; unstopped app load</string>
+    <string name="rec_bg_apps_detail">%1$d background or unstopped apps are competing for TV memory.</string>
+    <string name="rec_action_trim_apps">TRIM APPS</string>
+    <string name="rec_uptime_title">Extended continuous TV uptime</string>
+    <string name="rec_uptime_detail">TV running continuously for %1$s. A clean restart resets memory leaks.</string>
+    <string name="rec_animations_title">UI animation scales at default 1.0x</string>
+    <string name="rec_animations_detail">Lowering Window, Transition, and Animator scales to 0.5x makes TV menus feel snappier.</string>
+    <string name="rec_action_tweaks">OPEN TWEAKS</string>
+    <string name="rec_network_title">Streaming network or DNS latency warning</string>
+    <string name="rec_network_detail">High latency, buffer risk, or disconnected state detected. Run a live benchmark and DNS check.</string>
+    <string name="rec_action_network">CHECK NETWORK</string>
+    <string name="rec_tier1_title">Unlock Tier 1 Privileged Shell</string>
+    <string name="rec_tier1_detail">Pair Shizuku or Wireless ADB once to enable real force-stop, cache trim, bloatware disable, and 0.5x scales.</string>
+    <string name="rec_action_tier_setup">SETUP TIER 1</string>
+
+    <!-- Network & DNS Optimizer -->
+    <string name="network_screen_title">NETWORK &amp; DNS DIAGNOSTICS</string>
+    <string name="network_screen_subtitle">Measure live streaming throughput, jitter, Wi-Fi/Ethernet link speed, and DNS RTT.</string>
+    <string name="network_verdict_4k">4K STREAMING READY</string>
+    <string name="network_verdict_hd">HD STREAMING ONLY</string>
+    <string name="network_verdict_buffer">BUFFER RISK</string>
+    <string name="network_verdict_offline">OFFLINE</string>
+    <string name="network_verdict_unmeasured">NOT BENCHMARKED</string>
+    <string name="network_measuring_cta">Measuring…</string>
+    <string name="network_run_test_cta">Run Speed &amp; DNS Test</string>
+    <string name="network_link_header">LIVE LINK &amp; STREAMING THROUGHPUT</string>
+    <string name="network_metrics_line1">Latency: %1$s · Jitter: %2$s</string>
+    <string name="network_metrics_line2">Band: %1$s · RSSI: %2$s · Link: %3$s</string>
+    <string name="network_current_dns">Private DNS: %1$s</string>
+    <string name="network_open_wifi_settings">Open Network Settings</string>
+    <string name="network_dns_header">DNS RESOLVER BENCHMARK &amp; PRIVATE DNS</string>
+    <string name="network_dns_tier1_note">Select any resolver below to switch Android Private DNS immediately via Tier 1.</string>
+    <string name="network_dns_tier0_note">Run the test to compare DNS RTT, then open Network Settings or enable Tier 1 to switch DNS.</string>
+    <string name="network_dns_reset_auto">Reset Private DNS to Automatic</string>
+
+    <!-- Speed-Up Tweaks & Streaming Mode -->
+    <string name="tweaks_screen_title">SPEED-UP TWEAKS &amp; STREAMING MODE</string>
+    <string name="tweaks_screen_subtitle">Tune system animation scales with 1-click snapshot undo or launch streaming apps cleanly.</string>
+    <string name="tweaks_anim_header">SYSTEM ANIMATION SCALES</string>
+    <string name="tweaks_current_scales">Window %.1fx · Transition %.1fx · Animator %.1fx</string>
+    <string name="tweaks_anim_tier1_desc">Changes are snapshotted locally before applying so you can revert anytime.</string>
+    <string name="tweaks_anim_tier0_desc">Tier 0 can inspect current scales and open Developer Options; enable Tier 1 for 1-click switching.</string>
+    <string name="tweaks_scale_1x">1.0x Normal</string>
+    <string name="tweaks_scale_05x">0.5x Fast</string>
+    <string name="tweaks_scale_off">Off (0x)</string>
+    <string name="tweaks_undo_cta">Restore Previous Animation Scales</string>
+    <string name="tweaks_open_dev_options">Developer Options</string>
+    <string name="tweaks_streaming_header">STREAMING PRE-FLIGHT MODE</string>
+    <string name="tweaks_streaming_desc">Stops eligible non-protected background apps before launching your streaming app.</string>
+    <string name="tweaks_no_streaming_apps">No streaming apps detected on this TV yet.</string>
+    <string name="tweaks_launch_clean_cta">Clean &amp; Launch</string>
+
+    <!-- Bloatware Manager -->
+    <string name="bloatware_screen_title">REVERSIBLE OEM BLOATWARE MANAGER</string>
+    <string name="bloatware_screen_subtitle">Safely disable preinstalled TV promotional packages for user 0 with full backup restore.</string>
+    <string name="bloatware_restore_all_cta">RESTORE ALL (%1$d)</string>
+    <string name="bloatware_empty_title">No cataloged OEM bloatware detected</string>
+    <string name="bloatware_empty_body">Installed system packages on this TV do not match known promotional bloatware entries.</string>
+    <string name="bloatware_protected_notice">Protected core package — disable locked</string>
+    <string name="bloatware_enable_cta">RE-ENABLE PACKAGE</string>
+    <string name="bloatware_disable_cta">DISABLE FOR USER 0 (REVERSIBLE)</string>
+    <string name="bloatware_state_disabled">Disabled</string>
+    <string name="bloatware_safety_safe">Safe</string>
+    <string name="bloatware_safety_caution">Caution</string>
+    <string name="bloatware_safety_locked">Do Not Touch</string>
+
+    <!-- Action Feedback -->
+    <string name="feedback_tier1_required">Requires Tier 1 (Shizuku or Wireless ADB) to apply directly.</string>
+    <string name="feedback_action_applied">Action applied and saved safely.</string>
+    <string name="feedback_action_failed">Action could not be completed on this device.</string>
+    <string name="feedback_bloatware_restored">Backed-up disabled packages restored.</string>
+    <string name="feedback_saf_deleted">Selected leftover files deleted safely.</string>
+
+    <!-- AdMob Monetization, AI Scan Quota & UMP Consent -->
+    <string name="ai_scans_remaining_badge">Scans Left Today: %1$d</string>
+    <string name="ai_scans_unlimited_badge">Unlimited Scans · Ad-Free</string>
+    <string name="ai_scans_quota_reached_title">Daily Free Scan Used</string>
+    <string name="ai_scans_quota_reached_desc">You get 1 free Deep Scan per day. Watch a short video ad to unlock another scan.</string>
+    <string name="unlock_deep_hardware_check_title">Unlock Another Deep Scan</string>
+    <string name="unlock_deep_hardware_check_desc">Need another scan today? Watch a short video ad for +1 Deep Scan.</string>
+    <string name="watch_video_plus_scans_cta">Watch Short Ad (+1 Scan)</string>
+    <string name="ad_loading_hint">Preparing ad… Connect to internet to unlock +1 scan.</string>
+    <string name="reward_scans_unlocked_toast">+1 Deep Scan unlocked!</string>
+    <string name="done_cta">Done</string>
+    <string name="save_repair_report_cta">Save Repair Report</string>
+    <string name="repair_report_saved_feedback">Repair report saved locally to device storage.</string>
+    <string name="settings_privacy_ads_title">PRIVACY &amp; AD PREFERENCES</string>
+    <string name="settings_privacy_ad_preferences_cta">Privacy &amp; Ad Preferences</string>
+    <string name="settings_privacy_form_unavailable">Privacy options are not required or currently unavailable offline.</string>
+    <string name="settings_ad_free_title">Ad-Free Mode (Demo)</string>
+    <string name="settings_ad_free_desc">Suppresses all Interstitial and Rewarded ads across diagnostic completions and scans.</string>
+    <string name="tweaks_screen_test_cta">TV Screen Test Pattern</string>
+    <string name="tweaks_screen_test_hint">Full-screen SMPTE color &amp; overscan calibration active · Press Back or Select to exit</string>
+    <string name="usage_access_grant_cta">GRANT USAGE ACCESS</string>
+    <string name="usage_access_fallback_snackbar">Usage Access is hidden by this TV firmware. Opened Application Settings instead.</string>
+    <string name="report_inaccurate_ai_advice_cta">Report inaccurate AI advice</string>
+    <string name="ai_feedback_logged_toast">AI accuracy feedback logged locally. Thank you.</string>
+</resources>

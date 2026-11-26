@@ -1,0 +1,256 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="260dp"
+    android:height="210dp"
+    android:viewportWidth="260"
+    android:viewportHeight="210">
+
+    <!-- Soft Shadow Halo Behind Frame -->
+    <path
+        android:pathData="M64,24 L196,24 L196,154 L64,154 Z M72,32 L72,146 L188,146 L188,32 Z"
+        android:fillType="evenOdd"
+        android:fillColor="#6605070A" />
+
+    <!-- Metallic 3D Beveled Gold Square Frame -->
+    <path
+        android:pathData="M62,20 L198,20 L198,150 L62,150 Z M71,29 L71,141 L189,141 L189,29 Z"
+        android:fillType="evenOdd">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="62"
+                android:startY="20"
+                android:endX="198"
+                android:endY="150"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFF5D4" />
+                <item android:offset="0.32" android:color="#DEC076" />
+                <item android:offset="0.68" android:color="#B2893D" />
+                <item android:offset="1" android:color="#7B581E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Bevel Shadow & Crisp Top Specular Edge of Square Frame -->
+    <path
+        android:pathData="M71,29 L189,29 L189,141 L71,141 Z"
+        android:fillColor="#00000000"
+        android:strokeWidth="1.6"
+        android:strokeColor="#6D4D18" />
+    <path
+        android:pathData="M62.8,20.8 L197.2,20.8 L197.2,149.2 L62.8,149.2 Z"
+        android:fillColor="#00000000"
+        android:strokeWidth="1.4"
+        android:strokeColor="#FFF6D6" />
+
+    <!-- Dual Curved Lower Emblem Ribbons (Wrapping behind tail/chest) -->
+    <path android:pathData="M42,130 Q130,108 218,130 L212,138 Q130,118 48,138 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="42" android:startY="124" android:endX="218" android:endY="124" android:type="linear">
+                <item android:offset="0" android:color="#9C752E" />
+                <item android:offset="0.28" android:color="#F4DFA4" />
+                <item android:offset="0.5" android:color="#C79F4E" />
+                <item android:offset="0.72" android:color="#F4DFA4" />
+                <item android:offset="1" android:color="#8F6924" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M52,141 Q130,121 208,141 L201,148 Q130,130 59,148 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="52" android:startY="136" android:endX="208" android:endY="136" android:type="linear">
+                <item android:offset="0" android:color="#7F5B1E" />
+                <item android:offset="0.5" android:color="#D6B164" />
+                <item android:offset="1" android:color="#7F5B1E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- LEFT WING: Deep Drop Shadow -->
+    <path
+        android:pathData="M120,92 C86,74 42,46 16,12 C22,52 58,92 114,116 Z"
+        android:fillColor="#9906090D" />
+
+    <!-- LEFT WING: Lower Bronze Shadow Facets -->
+    <path android:pathData="M118,88 C86,68 44,44 17,11 C31,34 65,64 114,94 Z" android:fillColor="#876121" />
+    <path android:pathData="M116,96 C85,78 48,58 23,36 C36,56 68,78 113,102 Z" android:fillColor="#966E29" />
+    <path android:pathData="M114,104 C88,91 56,77 35,62 C49,80 76,97 112,110 Z" android:fillColor="#A47B31" />
+    <path android:pathData="M114,112 C93,104 68,94 52,85 C65,100 88,113 114,119 Z" android:fillColor="#8B6423" />
+
+    <!-- LEFT WING: Sculpted Upper Metallic Gold Feathers (5 Sweeping Faceted Blades) -->
+    <!-- Feather 1 (Top Sweeping Tip) -->
+    <path android:pathData="M122,82 C92,62 50,38 15,8 C22,26 48,50 116,89 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="15" android:startY="8" android:endX="120" android:endY="88" android:type="linear">
+                <item android:offset="0" android:color="#FFF7DA" />
+                <item android:offset="0.45" android:color="#E5C476" />
+                <item android:offset="1" android:color="#A77E34" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Feather 2 -->
+    <path android:pathData="M119,90 C90,72 52,54 22,34 C34,52 64,73 114,97 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="22" android:startY="34" android:endX="118" android:endY="96" android:type="linear">
+                <item android:offset="0" android:color="#FAF0CE" />
+                <item android:offset="0.55" android:color="#D6AF5E" />
+                <item android:offset="1" android:color="#956E29" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Feather 3 -->
+    <path android:pathData="M116,98 C90,84 58,72 34,59 C48,75 74,90 112,105 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="34" android:startY="59" android:endX="115" android:endY="105" android:type="linear">
+                <item android:offset="0" android:color="#F4E2AC" />
+                <item android:offset="0.6" android:color="#C99F4F" />
+                <item android:offset="1" android:color="#8C6523" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Feather 4 -->
+    <path android:pathData="M114,106 C92,97 68,88 50,81 C63,94 84,104 113,113 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="50" android:startY="81" android:endX="114" android:endY="113" android:type="linear">
+                <item android:offset="0" android:color="#EED492" />
+                <item android:offset="1" android:color="#936B27" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Feather 5 (Inner Pinion) -->
+    <path android:pathData="M115,114 C98,108 78,104 68,100 C80,111 98,118 116,121 Z" android:fillColor="#D4AD5C" />
+
+    <!-- RIGHT WING: Deep Drop Shadow -->
+    <path
+        android:pathData="M140,92 C174,74 218,46 244,12 C238,52 202,92 146,116 Z"
+        android:fillColor="#9906090D" />
+
+    <!-- RIGHT WING: Lower Bronze Shadow Facets -->
+    <path android:pathData="M142,88 C174,68 216,44 243,11 C229,34 195,64 146,94 Z" android:fillColor="#876121" />
+    <path android:pathData="M144,96 C175,78 212,58 237,36 C224,56 192,78 147,102 Z" android:fillColor="#966E29" />
+    <path android:pathData="M146,104 C172,91 204,77 225,62 C211,80 184,97 148,110 Z" android:fillColor="#A47B31" />
+    <path android:pathData="M146,112 C167,104 192,94 208,85 C195,100 172,113 146,119 Z" android:fillColor="#8B6423" />
+
+    <!-- RIGHT WING: Sculpted Upper Metallic Gold Feathers (5 Sweeping Faceted Blades) -->
+    <path android:pathData="M138,82 C168,62 210,38 245,8 C238,26 212,50 144,89 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="245" android:startY="8" android:endX="140" android:endY="88" android:type="linear">
+                <item android:offset="0" android:color="#FFF7DA" />
+                <item android:offset="0.45" android:color="#E5C476" />
+                <item android:offset="1" android:color="#A77E34" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M141,90 C170,72 208,54 238,34 C226,52 196,73 146,97 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="238" android:startY="34" android:endX="142" android:endY="96" android:type="linear">
+                <item android:offset="0" android:color="#FAF0CE" />
+                <item android:offset="0.55" android:color="#D6AF5E" />
+                <item android:offset="1" android:color="#956E29" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M144,98 C170,84 202,72 226,59 C212,75 186,90 148,105 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="226" android:startY="59" android:endX="145" android:endY="105" android:type="linear">
+                <item android:offset="0" android:color="#F4E2AC" />
+                <item android:offset="0.6" android:color="#C99F4F" />
+                <item android:offset="1" android:color="#8C6523" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M146,106 C168,97 192,88 210,81 C197,94 176,104 147,113 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="210" android:startY="81" android:endX="146" android:endY="113" android:type="linear">
+                <item android:offset="0" android:color="#EED492" />
+                <item android:offset="1" android:color="#936B27" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M145,114 C162,108 182,104 192,100 C180,111 162,118 144,121 Z" android:fillColor="#D4AD5C" />
+
+    <!-- Fanned Beveled Tail Feathers (5 Facets) -->
+    <path android:pathData="M121,132 L96,174 L110,178 L125,136 Z" android:fillColor="#A47B32" />
+    <path android:pathData="M139,132 L164,174 L150,178 L135,136 Z" android:fillColor="#876121" />
+    <path android:pathData="M125,134 L111,184 L124,187 L129,136 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="115" android:startY="134" android:endX="124" android:endY="187" android:type="linear">
+                <item android:offset="0" android:color="#F4DF9F" />
+                <item android:offset="1" android:color="#A88035" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M135,134 L149,184 L136,187 L131,136 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="135" android:startY="134" android:endX="145" android:endY="187" android:type="linear">
+                <item android:offset="0" android:color="#CCA353" />
+                <item android:offset="1" android:color="#7F5B1E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M130,132 L124,193 L130,196 L136,193 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="130" android:startY="132" android:endX="130" android:endY="196" android:type="linear">
+                <item android:offset="0" android:color="#FFF4D0" />
+                <item android:offset="0.55" android:color="#D6B061" />
+                <item android:offset="1" android:color="#9C752F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sculpted Chest Shield (Left Bright Bevel & Right Shadow Bevel) -->
+    <path android:pathData="M111,76 L130,76 L130,145 L114,122 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="111" android:startY="76" android:endX="130" android:endY="145" android:type="linear">
+                <item android:offset="0" android:color="#FFF5D4" />
+                <item android:offset="0.6" android:color="#DFBC70" />
+                <item android:offset="1" android:color="#A88035" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M130,76 L149,76 L146,122 L130,145 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="130" android:startY="76" android:endX="149" android:endY="145" android:type="linear">
+                <item android:offset="0" android:color="#D9B466" />
+                <item android:offset="0.6" android:color="#A88035" />
+                <item android:offset="1" android:color="#7A561D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Chest Geometric V-Armor Collar -->
+    <path android:pathData="M113,75 L130,113 L147,75 L139,75 L130,96 L121,75 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="113" android:startY="75" android:endX="147" android:endY="113" android:type="linear">
+                <item android:offset="0" android:color="#FFF8E2" />
+                <item android:offset="1" android:color="#DFBE74" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sculpted Falcon Neck & Head (Facing Right, Sharp Hooked Beak) -->
+    <path android:pathData="M115,49 C120,38 134,37 146,43 C152,46 156,51 155,56 L144,53 L146,59 L137,76 L112,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="115" android:startY="38" android:endX="152" android:endY="76" android:type="linear">
+                <item android:offset="0" android:color="#FFF6D6" />
+                <item android:offset="0.52" android:color="#DCBA6E" />
+                <item android:offset="1" android:color="#9C752F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crown Specular Highlight -->
+    <path
+        android:pathData="M120,42 C127,38 138,39 146,44 L138,47 C131,44 124,44 118,48 Z"
+        android:fillColor="#FFF9E6" />
+    <!-- Sharp Beak Highlight & Hook -->
+    <path
+        android:pathData="M144,44 L156,52 L152,57 L144,52 Z"
+        android:fillColor="#F4DF9E" />
+    <!-- Fierce Brow & Eye Slit -->
+    <path
+        android:pathData="M129,46 L142,48 L138,51 L127,50 Z"
+        android:fillColor="#11161D" />
+    <!-- Neck Collar Shadow Divider -->
+    <path
+        android:pathData="M112,74 L138,74 L134,79 L110,77 Z"
+        android:fillColor="#7D591E" />
+
+</vector>

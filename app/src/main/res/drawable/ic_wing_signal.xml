@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Outer signal waves -->
+    <path
+        android:pathData="M8.5,8.5 C4.5,12.5 4.5,19.5 8.5,23.5 M27.5,8.5 C31.5,12.5 31.5,19.5 27.5,23.5"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:strokeColor="#D5AE5E" />
+    <!-- Inner signal waves -->
+    <path
+        android:pathData="M12.2,11.5 C9.5,14.2 9.5,18.2 12.2,20.8 M23.8,11.5 C26.5,14.2 26.5,18.2 23.8,20.8"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFF1C6" />
+    <!-- Center antenna orb -->
+    <path android:pathData="M18,13.5 A2.6,2.6 0 1 1 17.99,13.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="15" android:startY="13" android:endX="21" android:endY="19" android:type="linear">
+                <item android:offset="0" android:color="#FFF8DF" />
+                <item android:offset="1" android:color="#C89F4E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Antenna tower mast -->
+    <path android:pathData="M17,18 L19,18 L21.5,31 L14.5,31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="16" android:startY="18" android:endX="20" android:endY="31" android:type="linear">
+                <item android:offset="0" android:color="#F4DFA4" />
+                <item android:offset="1" android:color="#8E6725" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

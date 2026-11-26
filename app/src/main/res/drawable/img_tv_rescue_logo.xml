@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Obsidian Core Disk -->
+    <path
+        android:fillColor="#11161D"
+        android:pathData="M54,6 A48,48 0 1,1 53.99,6 Z" />
+
+    <!-- Outer Brass Orbital Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,10 A44,44 0 1,1 53.99,10 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#C9A45C" />
+
+    <!-- Mint Active Recovery Arc (Top-Right Sweep) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,10 A44,44 0 0,1 96.5,42"
+        android:strokeWidth="3.5"
+        android:strokeColor="#84D8B0"
+        android:strokeLineCap="round" />
+
+    <!-- Brass Highlight Arc (Bottom-Left Sweep) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,98 A44,44 0 0,1 12.5,68"
+        android:strokeWidth="3"
+        android:strokeColor="#E7D4A7"
+        android:strokeLineCap="round" />
+
+    <!-- Orbital Satellite Dots -->
+    <path
+        android:fillColor="#84D8B0"
+        android:pathData="M96.5,42 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+    <path
+        android:fillColor="#E7D4A7"
+        android:pathData="M12.5,68 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+
+    <!-- Inner Shield Crest Backdrop -->
+    <path
+        android:fillColor="#1B222A"
+        android:pathData="M54,22 L80,31 L80,52 C80,68 68,80 54,87 C40,80 28,68 28,52 L28,31 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#C9A45C" />
+
+    <!-- Sleek TV Frame Inside Shield -->
+    <path
+        android:fillColor="#0D1014"
+        android:pathData="M35,38 L73,38 C74.6,38 76,39.4 76,41 L76,61 C76,62.6 74.6,64 73,64 L35,64 C33.4,64 32,62.6 32,61 L32,41 C32,39.4 33.4,38 35,38 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#E7D4A7" />
+
+    <!-- TV Stand Base -->
+    <path
+        android:fillColor="#C9A45C"
+        android:pathData="M44,68 L64,68 L67,72 L41,72 Z" />
+
+    <!-- Electric Pulse / Rescue Check Wave inside TV Screen -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,51 L45,51 L49,43 L54,59 L59,46 L63,51 L71,51"
+        android:strokeWidth="3"
+        android:strokeColor="#84D8B0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>

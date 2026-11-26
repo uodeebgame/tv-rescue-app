@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Broom handle angled top-left to center -->
+    <path android:pathData="M6.5,6.5 L9,4 L18.5,13.5 L16,16 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="6" android:startY="4" android:endX="18" android:endY="16" android:type="linear">
+                <item android:offset="0" android:color="#FFF4D2" />
+                <item android:offset="1" android:color="#B48A3D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Ferrule / collar band -->
+    <path
+        android:pathData="M14.5,15 L19.5,10 L22,12.5 L17,17.5 Z"
+        android:fillColor="#FFEFC0" />
+    <!-- Sweeping bristles -->
+    <path android:pathData="M15.5,17 L21.5,11.5 L31.5,24.5 L26.5,26 L28.5,29.5 L23,28 L20.5,31.5 L14,22.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="15" android:startY="12" android:endX="30" android:endY="31" android:type="linear">
+                <item android:offset="0" android:color="#FAF0CE" />
+                <item android:offset="0.55" android:color="#D5AE5D" />
+                <item android:offset="1" android:color="#8F6825" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bristle grooves -->
+    <path
+        android:pathData="M19.5,18 L24.5,26.5 M21.5,16.5 L27.5,25"
+        android:strokeWidth="1.2"
+        android:strokeColor="#6E4E18" />
+    <!-- Clean dust sparkles -->
+    <path
+        android:pathData="M10,27 A1.3,1.3 0 1 1 12.6,27 A1.3,1.3 0 1 1 10,27 M14,31 A1,1 0 1 1 16,31 A1,1 0 1 1 14,31 M7,23 A0.9,0.9 0 1 1 8.8,23 A0.9,0.9 0 1 1 7,23"
+        android:fillColor="#E9CC84" />
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tv_ink">#0D1014</color>
+    <color name="tv_panel">#151A20</color>
+    <color name="tv_panel_raised">#1B222A</color>
+    <color name="tv_panel_soft">#202933</color>
+    <color name="tv_line">#2B3540</color>
+    <color name="tv_text">#F3F5F7</color>
+    <color name="tv_muted">#9AA5B1</color>
+    <color name="tv_brass">#C9A45C</color>
+    <color name="tv_brass_highlight">#E7D4A7</color>
+    <color name="tv_healthy_mint">#84D8B0</color>
+    <color name="tv_attention_amber">#F2C66D</color>
+    <color name="tv_recovery_coral">#F08D82</color>
+    <color name="tv_support_blue">#8AB4F8</color>
+</resources>

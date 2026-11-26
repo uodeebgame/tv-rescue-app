@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Rescue</string>
+    <string name="brand_lockup_title">TV RESCUE</string>
+    <string name="brand_subtitle_discovery">منظف الذاكرة ومساعد أداء التلفاز</string>
+    <string name="brand_promise">مكان واحد لإعادة التلفاز إلى أدائه الطبيعي بهدوء.</string>
+    <string name="status_tv_ready">التلفاز جاهز</string>
+    <string name="lang_quick_toggle_label">EN / ع</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_deep_scan">فحص شامل</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_storage">التخزين</string>
+    <string name="nav_restart">إعادة التشغيل</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_back">رجوع</string>
+    <string name="nav_menu">الأدوات والقائمة</string>
+    <string name="home_quick_tools_title">أدوات سريعة</string>
+
+    <!-- Home Screen -->
+    <string name="hero_title">هل التلفاز بطيء؟</string>
+    <string name="hero_subtitle">أغلق تطبيقات الخلفية، وحرّر الذاكرة، ونظّف الجهاز بضغطة واحدة.</string>
+    <string name="rescue_my_tv">إنقاذ التلفاز الآن</string>
+    <string name="hero_helper">إغلاق تطبيقات الخلفية، وقياس الذاكرة المحررة، وتنظيف الملفات المؤقتة.</string>
+
+    <string name="symptom_section_title">ماذا يحدث في التلفاز الآن؟</string>
+    <string name="symptom_slow_tv">التلفاز بطيء</string>
+    <string name="symptom_slow_tv_desc">بطء في التنقل أو تقطع التشغيل بعد استخدام طويل.</string>
+    <string name="symptom_frozen_app">تطبيق متجمد</string>
+    <string name="symptom_frozen_app_desc">توقف أحد تطبيقات البث أو تعلقه أثناء التشغيل.</string>
+    <string name="symptom_unresponsive_tv">التلفاز لا يستجيب</string>
+    <string name="symptom_unresponsive_tv_desc">توقف استجابة الريموت أو تعليق الصوت والصورة.</string>
+
+    <!-- Winged Eagle Home Stage -->
+    <string name="home_wing_ram_title">تحرير الذاكرة</string>
+    <string name="home_wing_ram_used">مستخدم %1$d%%</string>
+    <string name="home_wing_ram_cleaning">جارٍ تحرير الذاكرة…</string>
+    <string name="home_wing_ram_cleaning_pct">تحرير الذاكرة · %1$d%%</string>
+    <string name="home_wing_cache_title">تنظيف المؤقت</string>
+    <string name="home_wing_cache_free">متاح %1$s</string>
+    <string name="home_wing_cache_cleaning">جارٍ تنظيف المؤقت…</string>
+    <string name="home_wing_cache_cleaning_pct">تنظيف المؤقت · %1$d%%</string>
+    <string name="home_wing_progress_semantics">%1$s قيد التنفيذ</string>
+    <string name="home_wing_apps_title">التطبيقات النشطة</string>
+    <string name="home_wing_apps_running">%1$d نشط</string>
+    <string name="home_wing_apps_unstopped">%1$d غير متوقف · الصلاحية مغلقة</string>
+    <string name="home_wing_apps_needs_usage">تفعيل صلاحية الاستخدام</string>
+    <string name="home_wing_apps_clear">0 نشط</string>
+    <string name="home_wing_scan_title">فحص شامل</string>
+    <string name="home_wing_scan_idle">فحص الجهاز والملفات</string>
+    <string name="home_wing_scan_needed">يحتاج متابعة</string>
+    <string name="home_start_rescue_title">ابدأ إنقاذ التلفاز</string>
+    <string name="home_start_rescue_desc">أغلق تطبيقات الخلفية، ونظّف الملفات المؤقتة، وحرّر الذاكرة فوراً.</string>
+
+    <!-- Thermal States -->
+    <string name="thermal_cool">طبيعية</string>
+    <string name="thermal_light">دافئة</string>
+    <string name="thermal_moderate">مرتفعة</string>
+    <string name="thermal_severe">ساخنة</string>
+    <string name="thermal_critical">حرارة حرجة</string>
+    <string name="thermal_unavailable">غير متاحة</string>
+
+    <!-- Health Panel -->
+    <string name="health_memory">الذاكرة</string>
+    <string name="health_storage">التخزين</string>
+    <string name="health_last_rescue">آخر عملية إنقاذ</string>
+    <string name="health_capability_mode">وضع الصلاحيات</string>
+    <string name="health_headroom_format">متاح %1$s من أصل %2$s</string>
+    <string name="health_threshold_margin">حد الذاكرة المنخفضة: %1$s</string>
+    <string name="health_low_ram_badge">جهاز تلفاز بذاكرة محدودة</string>
+    <string name="health_never_run">لم يتم تنفيذ إنقاذ بعد</string>
+    <string name="footer_trust_line">بدون حساب · يعمل دون اتصال · بدون خدمة تعمل في الخلفية</string>
+
+    <!-- Pressure Bands -->
+    <string name="pressure_healthy">مساحة ذاكرة مريحة</string>
+    <string name="pressure_elevated">ضغط ذاكرة مرتفع</string>
+    <string name="pressure_critical">ضغط حرج على الذاكرة</string>
+    <string name="pressure_unavailable">غير متاح على هذا التلفاز</string>
+
+    <!-- Capability Modes -->
+    <string name="cap_standard_tv">الوضع القياسي</string>
+    <string name="cap_system_storage">إجراء تخزين النظام متاح</string>
+    <string name="cap_managed_device">وضع الجهاز المُدار</string>
+    <string name="cap_advanced_disabled">الوصول المتقدم غير مفعّل</string>
+
+    <!-- Rescue Routine Steps -->
+    <string name="rescue_screen_title">روتين إنقاذ التلفاز</string>
+    <string name="rescue_step_1">فحص حالة الجهاز</string>
+    <string name="rescue_step_2">تنظيف الملفات المؤقتة لـ TV Rescue</string>
+    <string name="rescue_step_3">فحص إجراءات التخزين</string>
+    <string name="rescue_step_4">فتح استعادة التطبيق</string>
+    <string name="rescue_step_5">اختيار الخطوة الآمنة التالية</string>
+
+    <string name="clean_own_cache">تنظيف الملفات المؤقتة لـ TV Rescue</string>
+    <string name="cleaned_bytes_result">تم تنظيف %1$s</string>
+    <string name="cleaned_zero_note">تم مسح ذاكرة التخزين المؤقت الخاصة بالتطبيق فقط (تخزين وليس RAM).</string>
+
+    <!-- Step Statuses -->
+    <string name="status_running">جارٍ التنفيذ</string>
+    <string name="status_done">تم</string>
+    <string name="waiting_for_user">بانتظارك</string>
+    <string name="not_available_on_tv">غير متاح على هذا التلفاز</string>
+    <string name="status_skipped">تم التخطي</string>
+    <string name="status_failed_safe">غير متاح بشكل آمن</string>
+
+    <!-- Provenance Tags -->
+    <string name="prov_automatic">تم التنفيذ تلقائياً بواسطة TV Rescue</string>
+    <string name="prov_system">بدأ عبر شاشة نظام Android</string>
+    <string name="prov_user">بانتظار تأكيدك داخل Android</string>
+    <string name="prov_unavailable">غير متاح في وضع هذا التلفاز</string>
+
+    <!-- Result Cards -->
+    <string name="result_recovered_title">التلفاز جاهز الآن</string>
+    <string name="result_recovered_body">فحص TV Rescue مؤشرات الجهاز الحية، ونظّف ملفاته المؤقتة، وتأكد من وجود مساحة مريحة.</string>
+    <string name="result_system_cache_title">يمكن لـ Android مسح ذاكرة التخزين المؤقت للتطبيقات</string>
+    <string name="result_system_cache_body">يدعم جهازك شاشة النظام لتنظيف الذاكرة المؤقتة أو إدارة التخزين بأمان.</string>
+    <string name="result_frozen_app_title">قد يحتاج أحد التطبيقات إلى تدخل</string>
+    <string name="result_frozen_app_body">اختر التطبيق المتأثر لفتح إعداداته في Android، ثم اختر فرض الإيقاف أو مسح الذاكرة المؤقتة.</string>
+    <string name="result_restart_title">إعادة التشغيل هي الخطوة الأفضل الآن</string>
+    <string name="result_restart_body">لا يزال ضغط الذاكرة مرتفعاً. إعادة تشغيل التلفاز تنعش الذاكرة وتنهي الخدمات العالقة.</string>
+    <string name="result_power_cycle_title">نفّذ دورة تشغيل كاملة</string>
+    <string name="result_power_cycle_body">افصل التلفاز أو جهاز البث من الكهرباء لمدة دقيقة، ثم أعد توصيله واضغط زر التشغيل.</string>
+
+    <!-- Actions / CTAs -->
+    <string name="open_system_cleanup">فتح تنظيف النظام</string>
+    <string name="open_app_controls">فتح إعدادات التطبيق</string>
+    <string name="show_restart_steps">عرض خطوات إعادة التشغيل</string>
+    <string name="run_rescue_again">إعادة تشغيل الإنقاذ</string>
+    <string name="back_to_home">العودة للرئيسية</string>
+    <string name="cancel_action">إلغاء</string>
+    <string name="continue_to_android">فتح إعدادات Android</string>
+
+    <!-- Before / After Delta -->
+    <string name="delta_card_title">مقارنة قبل وبعد الإجراء</string>
+    <string name="delta_memory_change">التغير في مساحة الذاكرة: %1$s</string>
+    <string name="delta_storage_change">التغير في مساحة التخزين: %1$s</string>
+    <string name="delta_visited_system">تمت العودة من إعدادات Android — تم تحديث القراءات الحية.</string>
+    <string name="delta_no_change_hint">لم يظهر تغير ملموس في الذاكرة بعد — يُنصح بإعادة تشغيل التلفاز إذا استمر البطء.</string>
+
+    <!-- Apps Needing Attention -->
+    <string name="apps_screen_title">تطبيقات التلفاز</string>
+    <string name="apps_screen_subtitle">اختر تطبيقاً لإيقافه أو مسح ملفاته المؤقتة.</string>
+    <string name="filter_all_apps">الكل</string>
+    <string name="filter_streaming">البث</string>
+    <string name="filter_games">الألعاب</string>
+    <string name="filter_recent">الأحدث</string>
+    <string name="apps_empty_title">لا توجد تطبيقات مطابقة</string>
+    <string name="apps_empty_body">لا توجد تطبيقات مطابقة لهذا الفلتر. اختر «الكل» أو افتح تطبيقات النظام.</string>
+    <string name="apps_empty_active_title">لا توجد تطبيقات نشطة</string>
+    <string name="apps_empty_active_body">جميع التطبيقات متوقفة حالياً. اعرض «الكل» لمشاهدة كل التطبيقات.</string>
+    <string name="apps_show_all_cta">عرض كل التطبيقات</string>
+    <string name="apps_usage_access_banner_title">صلاحية الاستخدام مغلقة</string>
+    <string name="apps_usage_access_banner_body">فعّل صلاحية الاستخدام لعرض التطبيقات النشطة وحجم الملفات المؤقتة بدقة.</string>
+    <string name="apps_usage_access_cta">تفعيل الصلاحية</string>
+    <string name="apps_status_live">يعمل الآن</string>
+    <string name="apps_status_usage_active">نشط</string>
+    <string name="apps_status_recent">مؤخراً</string>
+    <string name="apps_status_unstopped">غير متوقف</string>
+    <string name="apps_status_force_stopped">متوقف</string>
+    <string name="apps_cache_data_format">المؤقت %1$s · البيانات %2$s</string>
+    <string name="apps_usage_today_format">الاستخدام اليوم: %1$s</string>
+    <string name="app_pre_handoff_title">إجراءات التطبيق</string>
+    <string name="app_pre_handoff_body">افتح إعدادات التطبيق لاختيار «فرض الإيقاف» عند التعليق أو «مسح المؤقت» لتوفير مساحة.</string>
+    <string name="app_step_1_hint">1. اختر فرض الإيقاف إذا كان متجمداً</string>
+    <string name="app_step_2_hint">2. اختر مسح المؤقت</string>
+    <string name="app_step_3_hint">3. اضغط رجوع للعودة</string>
+    <string name="intent_unavailable_fallback">تعذر فتح تفاصيل التطبيق هنا. افتح الإعدادات ← التطبيقات بالريموت.</string>
+    <string name="open_all_apps_settings">كل تطبيقات النظام</string>
+
+    <!-- Storage Screen -->
+    <string name="storage_screen_title">التخزين وتخفيف الذاكرة المؤقتة</string>
+    <string name="storage_screen_subtitle">امتلاء التخزين يبطئ فهرسة نظام Android TV وتشغيل تطبيقات البث.</string>
+    <string name="storage_own_cache_label">الملفات المؤقتة لـ TV Rescue</string>
+    <string name="storage_allocatable_label">مساحة مؤقتة قابلة للاسترداد</string>
+    <string name="storage_manage_cta">فتح إعدادات التخزين في التلفاز</string>
+    <string name="storage_clear_all_cta">فتح نافذة النظام لمسح المؤقت</string>
+    <string name="storage_unavailable_fallback">تعذر فتح إعدادات التخزين مباشرة على هذا التلفاز. افتح الإعدادات ← النظام ← التخزين يدوياً.</string>
+
+    <!-- Restart & Power Cycle Screen -->
+    <string name="restart_screen_title">إعادة التشغيل وتحديثات النظام</string>
+    <string name="restart_screen_subtitle">لا يمكن للتطبيقات العادية إعادة تشغيل التلفاز بصمت. استخدم هذه الخطوات الرسمية بأمان.</string>
+    <string name="restart_guide_title">إعادة التشغيل القياسية بالريموت</string>
+    <string name="restart_step_1">1. افتح الإعدادات أو اضغط مطولاً على زر التشغيل في الريموت لمدة 3 ثوانٍ.</string>
+    <string name="restart_step_2">2. اختر النظام ← إعادة التشغيل (أو حول الجهاز ← إعادة التشغيل).</string>
+    <string name="restart_step_3">3. انتظر حتى 45 ثانية لاستقرار الشاشة الرئيسية.</string>
+    <string name="power_cycle_guide_title">دورة تشغيل كاملة (60 ثانية)</string>
+    <string name="power_cycle_step_1">1. افصل سلك الكهرباء عن التلفاز أو جهاز البث من المقبس.</string>
+    <string name="power_cycle_step_2">2. انتظر 60 ثانية كاملة لتفريغ الذاكرة وحالة منافذ HDMI.</string>
+    <string name="power_cycle_step_3">3. أعد توصيل الكهرباء واضغط زر التشغيل مرة واحدة.</string>
+    <string name="open_device_settings">فتح إعدادات التلفاز</string>
+    <string name="open_play_updates">فتح متجر Play</string>
+    <string name="restart_now_cta">إعادة تشغيل التلفاز الآن</string>
+    <string name="restart_confirm_title">تأكيد إعادة تشغيل التلفاز؟</string>
+    <string name="restart_confirm_body">تعيد العملية تنشيط ذاكرة النظام وإنهاء الخدمات العالقة ومشاكل HDMI. أكّد لإعادة التشغيل مباشرة أو فتح شاشة النظام الرسمية.</string>
+    <string name="restart_confirm_cta">تأكيد إعادة التشغيل</string>
+    <string name="restart_cancel_cta">إلغاء</string>
+    <string name="restart_direct_triggered_notice">تم إرسال أمر إعادة التشغيل المباشر إلى نظام Android TV.</string>
+    <string name="settings_intent_unavailable">الاختصار المباشر مقيد على هذا التلفاز. اضغط زر الإعدادات في الريموت.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">سجل الإنقاذ المحلي</string>
+    <string name="history_screen_subtitle">محفوظ محلياً على هذا التلفاز فقط دون مزامنة سحابية أو تتبع.</string>
+    <string name="history_empty_title">لا توجد عمليات إنقاذ مسجلة بعد</string>
+    <string name="history_empty_body">شغّل إنقاذ التلفاز من الرئيسية لتسجيل القياسات والملفات المنظفة والنتائج.</string>
+    <string name="history_clear_cta">مسح السجل المحلي</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">التفضيلات والتشخيص</string>
+    <string name="settings_screen_subtitle">اختر لغة العرض وخيارات إمكانية الوصول وراجع جاهزية النظام الحقيقية.</string>
+    <string name="settings_language_label">لغة العرض</string>
+    <string name="settings_lang_system">لغة الجهاز الافتراضية</string>
+    <string name="settings_lang_en">English (LTR)</string>
+    <string name="settings_lang_ar">العربية (RTL)</string>
+    <string name="settings_diagnostics_note">تُقرأ جميع بيانات الذاكرة والحرارة والتخزين وقوائم التطبيقات مباشرة من هذا الجهاز.</string>
+
+    <!-- Live Diagnostics & Interactive Rescue Details -->
+    <string name="refresh_telemetry">تحديث الفحص الحي</string>
+    <string name="refreshing_telemetry">جارٍ التحديث…</string>
+    <string name="dismiss_feedback">إغلاق</string>
+    <string name="step1_detail_format">الذاكرة المتاحة %1$s · التخزين المتاح %2$s</string>
+    <string name="step1_detail_trimmed"> · تم تفريغ %1$d أيقونة مؤقتة</string>
+    <string name="step2_detail_cleaned">فحص %1$d ملف مؤقت · تم حذف %2$s</string>
+    <string name="step2_detail_already_clean">فحص %1$d ملف مؤقت · 0 B ملفات مؤقتة للحذف</string>
+    <string name="step3_detail_clear_all">%1$s قابل للاسترداد · افتح التخزين لمسح المؤقت</string>
+    <string name="step3_detail_manage_allocatable">%1$s قابل للاسترداد · إعدادات التخزين جاهزة</string>
+    <string name="step3_detail_manage_ready">متاح %1$s · إعدادات التخزين جاهزة</string>
+    <string name="step4_detail_apps_ready">تم فحص %1$d تطبيق · متاح لفرض الإيقاف عند الحاجة</string>
+    <string name="step4_detail_no_apps">لا توجد تطبيقات مستخدم متبقية نشطة</string>
+    <string name="step4_detail_power_cycle">تم التخطي — التلفاز لا يستجيب؛ نفّذ دورة التشغيل الكاملة</string>
+    <string name="result_diagnostics_summary">تم فحص %1$d ملف · %2$s قابل للاسترداد · %3$d تطبيق</string>
+    <string name="result_quick_apps_title">أبرز التطبيقات لفرض الإيقاف أو مسح المؤقت</string>
+    <string name="app_footprint_format">حجم %1$s</string>
+    <string name="app_user_tag">تطبيق مستخدم</string>
+    <string name="app_system_tag">نظام</string>
+    <string name="nav_expand">القائمة</string>
+
+    <!-- Real-Time Progress Status Messages -->
+    <string name="progress_phase_badge">العملية %1$d من %2$d</string>
+    <string name="progress_analyzing_memory">قياس الذاكرة المحررة والمساحة المتاحة…</string>
+    <string name="progress_clearing_cache">تنظيف ملفات TV Rescue المؤقتة…</string>
+    <string name="progress_clearing_cache_item">تنظيف الملفات (%1$d مفحوص · %2$s)…</string>
+    <string name="progress_probing_storage">فحص تخزين التلفاز وخيارات التنظيف…</string>
+    <string name="progress_scanning_apps">إغلاق تطبيقات الخلفية وتحرير الذاكرة…</string>
+    <string name="progress_scanning_app_item">فحص التطبيقات (%1$d/%2$d): %3$s…</string>
+    <string name="progress_finalizing">فحص أدوات النظام وإعادة التشغيل…</string>
+    <string name="progress_complete">تم — قياس الذاكرة والتخزين مكتمل</string>
+    <string name="progress_counter_files">تم فحص %1$d ملف</string>
+    <string name="progress_counter_cleaned">تم تنظيف %1$s</string>
+    <string name="progress_counter_active_apps">%1$d تطبيق نشط</string>
+
+    <!-- Core Action 1 & 2: Close Running Apps + Clear Cache -->
+    <string name="close_all_active_apps">إغلاق التطبيقات النشطة (%1$d)</string>
+    <string name="close_all_active_apps_empty">إدارة تطبيقات التلفاز</string>
+    <string name="apps_close_bg_now">إغلاق تطبيقات الخلفية</string>
+    <string name="clear_cache_now">تنظيف ملفاتنا المؤقتة</string>
+    <string name="filter_active_apps">النشطة</string>
+    <string name="app_status_active">نشط</string>
+    <string name="app_status_stopped">متوقف</string>
+    <string name="history_trim_signaled">تم إغلاق %1$d بالخلفية</string>
+    <string name="queue_header">التطبيقات العالقة (%1$d من %2$d)</string>
+    <string name="queue_instruction">يتحكم Android في التأكيد النهائي لفرض إيقاف التطبيق النشط %1$s، ثم عد إلى هنا.</string>
+    <string name="queue_open_app_cta">فتح إعدادات التطبيق: %1$s</string>
+    <string name="queue_skip_cta">تخطي</string>
+    <string name="queue_finish_cta">تم</string>
+    <string name="queue_complete_title">تمت مراجعة جميع التطبيقات العالقة</string>
+    <string name="queue_complete_body">تمت مراجعة %1$d تطبيق · تغير الذاكرة المؤكد: %2$s</string>
+    <string name="queue_last_app_delta">تغير ذاكرة آخر تطبيق: %1$s · الإجمالي: %2$s</string>
+    <string name="queue_transparency_note">تُغلق تطبيقات الخلفية تلقائياً؛ ويطلب Android التأكيد فقط لفرض إيقاف التطبيقات النشطة في الواجهة.</string>
+
+    <!-- Center Rescue Core & 6-Node Orbital Spec -->
+    <string name="splash_logo_tagline">إغلاق التطبيقات وتحرير الذاكرة بضغطة واحدة لأجهزة Android TV</string>
+    <string name="idle_core_title">جاهز للإنقاذ</string>
+    <string name="hub_tap_to_scan">اضغط للإغلاق وتحرير الذاكرة</string>
+    <string name="hub_scanning_badge">جارٍ الإنقاذ</string>
+    <string name="hub_optimized_title">تم</string>
+    <string name="current_run_header">الفحص الحالي</string>
+    <string name="ready_works_offline">جاهز · يعمل دون اتصال</string>
+    <string name="footer_works_offline">يعمل دون اتصال</string>
+
+    <!-- 6 Canonical Orbit Process Nodes (Close Apps & Reclaim RAM First) -->
+    <string name="orbit_step_apps">إغلاق التطبيقات</string>
+    <string name="orbit_step_ram">تحرير الذاكرة</string>
+    <string name="orbit_step_health">فحص الذاكرة</string>
+    <string name="orbit_step_own_files">ملفاتنا</string>
+    <string name="orbit_step_system_cache">تخزين التلفاز</string>
+    <string name="orbit_step_restart">إعادة التشغيل</string>
+    <string name="orbit_step_updates">أدوات النظام</string>
+
+    <!-- Legacy aliases kept for compatibility -->
+    <string name="orbit_step_memory">فحص الذاكرة</string>
+    <string name="orbit_step_cache">ملفاتنا</string>
+    <string name="orbit_step_storage">تخزين التلفاز</string>
+    <string name="orbit_step_verify">أدوات النظام</string>
+
+    <!-- Active / Confirmation / Complete Copy Map -->
+    <string name="close_apps_active_title">إغلاق تطبيقات الخلفية</string>
+    <string name="ram_reclaim_active_title">تحرير وقياس الذاكرة</string>
+    <string name="health_active_title">قياس الذاكرة المحررة</string>
+    <string name="own_files_active_title">تنظيف ملفات TV Rescue</string>
+    <string name="tv_storage_active_title">فحص تخزين التلفاز</string>
+    <string name="own_files_done_summary">تم تنظيف %1$s من ملفات TV Rescue</string>
+    <string name="own_files_feedback_cleaned">ملفاتنا: تم تنظيف %1$s من الملفات المؤقتة (%2$d ملف).</string>
+    <string name="own_files_feedback_already_clean">تم فحص ملفاتنا (%1$d ملف): نظيف بالفعل (0 B).</string>
+    <string name="system_cleanup_available">تنظيف النظام متاح</string>
+    <string name="apps_active_title">إغلاق تطبيقات الخلفية</string>
+    <string name="restart_checking_title">فحص الحاجة لإعادة التشغيل</string>
+    <string name="updates_checking_title">فحص أدوات النظام</string>
+    <string name="android_confirmation_title">تأكيد من Android</string>
+    <string name="android_confirmation_detail">اختر فرض الإيقاف أو مسح ذاكرة التخزين المؤقت في Android ثم عد إلى هنا.</string>
+    <string name="waiting_for_your_confirmation">بانتظار تأكيدك</string>
+    <string name="updates_ready_detail">إعدادات التلفاز ومتجر Play متاحان</string>
+    <string name="system_info_minimal_detail">أدوات الإنقاذ المحلية جاهزة</string>
+    <string name="restart_not_needed">لا حاجة لها حالياً</string>
+    <string name="restart_advised_badge">موصى به</string>
+
+    <string name="progress_closing_app_item">إغلاق في الخلفية (%1$d/%2$d): %3$s…</string>
+    <string name="step_apps_closed_detail">تم إغلاق %1$d بالخلفية · %2$d يحتاج إيقافاً يدوياً</string>
+    <string name="ram_reclaimed_detail">تغير الذاكرة %1$s · المتاح %2$s</string>
+    <string name="result_closed_summary">تم إغلاق %1$d · +%2$s ذاكرة · تنظيف %3$s</string>
+    <string name="force_stop_remaining_cta">إيقاف التطبيقات النشطة (%1$d)</string>
+    <string name="perm_section_title">صلاحيات النظام والقدرات</string>
+    <string name="perm_kill_bg">التحكم بعمليات الخلفية</string>
+    <string name="perm_usage_stats">الوصول لاستخدام التطبيقات</string>
+    <string name="perm_grant_usage_cta">تفعيل صلاحية الاستخدام</string>
+    <string name="perm_granted">مفعّل</string>
+    <string name="perm_optional">غير مفعّل</string>
+
+    <!-- Accessibility Settings & Semantics -->
+    <string name="settings_accessibility_title">الوضوح وتقليل الحركة</string>
+    <string name="settings_reduce_motion">تقليل الحركة</string>
+    <string name="settings_reduce_motion_desc">يستبدل حركة المدار بالتلاشي الهادئ مع الحفاظ على مؤشر التقدم وعلامات الإتمام.</string>
+    <string name="settings_large_text">وضع النص الكبير</string>
+    <string name="settings_large_text_desc">يكبّر النصوص والعناوين لسهولة القراءة من مسافة الجلوس.</string>
+    <string name="settings_mute_chime">كتم نغمة الانتهاء</string>
+    <string name="settings_mute_chime_desc">يكتم النغمة اللطيفة عند انتهاء فحص الإنقاذ.</string>
+    <string name="orbit_node_semantics">%1$s، العملية %2$d من 6، %3$s</string>
+    <string name="announce_health_complete">اكتمل قياس الذاكرة المحررة.</string>
+    <string name="announce_close_apps_complete">تم إغلاق تطبيقات الخلفية.</string>
+    <string name="announce_own_files_complete">اكتمل تنظيف ملفات TV Rescue.</string>
+    <string name="announce_android_confirmation">مطلوب تأكيد من Android.</string>
+    <string name="announce_rescue_done">اكتمل الإنقاذ.</string>
+
+    <!-- Deep Scan Audit Screen & Rescue Health Summary -->
+    <string name="deep_scan_title">فحص شامل للجهاز والتخزين</string>
+    <string name="deep_scan_subtitle">فحص سريع لحالة الذاكرة والتخزين وحرارة التلفاز والتطبيقات.</string>
+    <string name="deep_scan_running_title">جارٍ فحص التلفاز (4 خطوات)…</string>
+    <string name="deep_scan_phase_kernel">الخطوة 1/4: فحص الذاكرة والمعالج…</string>
+    <string name="deep_scan_phase_apps">الخطوة 2/4: فحص التطبيقات والملفات المؤقتة (%1$d/%2$d)…</string>
+    <string name="deep_scan_phase_storage">الخطوة 3/4: فحص مساحة التخزين المتاحة…</string>
+    <string name="deep_scan_phase_thermal">الخطوة 4/4: فحص الحرارة وسرعة الأداء…</string>
+    <string name="deep_scan_complete_announce">اكتمل الفحص الشامل.</string>
+    <string name="deep_scan_score_label">حالة الجهاز</string>
+    <string name="deep_scan_rescan">إعادة الفحص</string>
+    <string name="deep_scan_mem_card">الذاكرة والذاكرة الإضافية</string>
+    <string name="deep_scan_thermal_card">المعالج والحرارة والجهاز</string>
+    <string name="deep_scan_storage_card">التخزين والملفات المؤقتة</string>
+    <string name="deep_scan_consumers_card">التطبيقات الأكثر استهلاكاً</string>
+    <string name="deep_scan_findings_title">نتائج الفحص والحلول المقترحة</string>
+    <string name="deep_scan_no_issues">كل شيء في التلفاز يعمل بشكل ممتاز.</string>
+    <string name="deep_scan_hw_summary">%1$s · %2$s · %3$d أنوية</string>
+    <string name="deep_scan_cpu_load_label">ضغط المعالج (1د / 5د): %1$s / %2$s</string>
+    <string name="deep_scan_kernel_cache_label">ملفات مؤقتة بالذاكرة: %1$s · إضافية: %2$s</string>
+    <string name="deep_scan_swap_label">الذاكرة الإضافية (ZRAM): %1$s / %2$s</string>
+    <string name="deep_scan_thermal_headroom">حالة الحرارة: %1$d%%</string>
+    <string name="deep_scan_reserved_storage">محجوز للنظام: %1$s</string>
+    <string name="deep_scan_total_app_cache">مؤقت التطبيقات: %1$s</string>
+    <string name="deep_scan_cache_usage_prompt">فعّل صلاحية الاستخدام لعرض حجم الملفات المؤقتة لكل تطبيق.</string>
+    <string name="deep_scan_open_app_cta">إدارة</string>
+    <string name="deep_scan_uptime_label">مدة التشغيل: %1$s</string>
+    <string name="deep_scan_processes_label">التطبيقات المفتوحة: %1$d</string>
+    <string name="deep_scan_memory_class">حد ذاكرة التطبيق: %1$d م.ب</string>
+    <string name="deep_scan_powersave_on">توفير الطاقة: مفعّل</string>
+    <string name="deep_scan_powersave_off">توفير الطاقة: عادي</string>
+    <string name="deep_scan_cache_quota">حصة المؤقت للتطبيق: %1$s</string>
+    <string name="deep_scan_finding_mem_critical_title">انخفاض كبير في مساحة الذاكرة</string>
+    <string name="deep_scan_finding_mem_elevated_title">ضغط مرتفع على الذاكرة</string>
+    <string name="deep_scan_finding_mem_healthy_title">مساحة ذاكرة مريحة</string>
+    <string name="deep_scan_finding_mem_detail">متاح %1$s من أصل %2$s RAM</string>
+    <string name="deep_scan_finding_swap_title">الذاكرة الإضافية شبه ممتلئة</string>
+    <string name="deep_scan_finding_swap_detail">يُستخدم %1$s من أصل %2$s. إغلاق التطبيقات أو إعادة التشغيل يخفف البطء.</string>
+    <string name="deep_scan_finding_page_cache_title">ملفات مؤقتة في الذاكرة</string>
+    <string name="deep_scan_finding_page_cache_detail">%1$s ملفات مؤقتة و%2$s يمكن للنظام استعادتها عند الحاجة.</string>
+    <string name="deep_scan_finding_cache_hog_title">تطبيق يستهلك مساحة مؤقتة كبيرة</string>
+    <string name="deep_scan_finding_cache_hog_detail">يحتفظ %1$s بـ %2$s من الملفات المؤقتة. افتح إعداداته واختر مسح المؤقت.</string>
+    <string name="deep_scan_finding_uptime_title">التلفاز يعمل منذ مدة طويلة</string>
+    <string name="deep_scan_finding_uptime_detail">يعمل التلفاز متواصلاً منذ %1$s. إعادة التشغيل تنعش النظام والصوت.</string>
+    <string name="deep_scan_finding_thermal_title">ارتفاع درجة حرارة التلفاز</string>
+    <string name="deep_scan_finding_thermal_detail">الحرارة مرتفعة حالياً. إغلاق التطبيقات الثقيلة أو إعادة التشغيل يساعد في التبريد.</string>
+    <string name="deep_scan_finding_storage_title">انخفاض مساحة التخزين</string>
+    <string name="deep_scan_finding_storage_detail">تبقى %1$s فقط من التخزين. امتلاء المساحة يبطئ البث والتطبيقات.</string>
+    <string name="deep_scan_finding_own_cache_title">توجد ملفات مؤقتة</string>
+    <string name="deep_scan_finding_own_cache_detail">%1$s (%2$d ملف) يمكن تنظيفها فوراً.</string>
+    <string name="deep_scan_finding_usage_title">صلاحية الاستخدام مطلوبة للفحص الكامل</string>
+    <string name="deep_scan_finding_usage_detail">فعّل صلاحية الاستخدام لعرض حجم المؤقت والبيانات لكل تطبيق.</string>
+    <string name="deep_scan_action_close_apps">عرض التطبيقات النشطة</string>
+    <string name="deep_scan_action_clean_cache">تنظيف الملفات المؤقتة</string>
+    <string name="deep_scan_action_open_top_app">مسح مؤقت التطبيق</string>
+    <string name="deep_scan_action_restart">إعادة تشغيل التلفاز</string>
+
+    <string name="rescue_health_summary_title">أثر الإنقاذ على صحة الجهاز</string>
+    <string name="rescue_before_after_ram">الذاكرة المتاحة: %1$s ← %2$s</string>
+    <string name="rescue_thermal_status">الحرارة: %1$s</string>
+    <string name="rescue_storage_status">التخزين المتاح: %1$s</string>
+
+    <!-- MVP + v1.1 Navigation & Capability Tiers -->
+    <string name="nav_network">الشبكة وDNS</string>
+    <string name="nav_tweaks">تسريع الواجهة</string>
+    <string name="nav_bloatware">التطبيقات المدمجة</string>
+    <string name="nav_tier_setup">المستوى المتقدم</string>
+    <string name="home_health_score_chip">الصحة %1$d%%</string>
+
+    <string name="tier_0_badge">المستوى 0 · قياسي</string>
+    <string name="tier_1_badge">المستوى 1 · تحكم متقدم</string>
+    <string name="tier_2_badge">المستوى 2 · جذر / مالك</string>
+    <string name="tier_setup_short_cta">تفعيل المستوى 1</string>
+    <string name="tier_setup_screen_title">مستويات الصلاحيات والتحكم المتقدم</string>
+    <string name="tier_setup_screen_subtitle">اكتشف صلاحيات الجهاز وفعّل Shizuku أو ADB اللاسلكي لفتح الإجراءات العميقة.</string>
+    <string name="tier_reprobe_cta">إعادة الفحص</string>
+    <string name="tier_shizuku_header">ربط SHIZUKU BINDER IPC</string>
+    <string name="tier_shizuku_desc">يستخدم Shizuku عند تثبيته وتشغيله لتنفيذ فرض الإيقاف وتقليص المؤقت وضبط السرعة بدون روت.</string>
+    <string name="tier_open_shizuku_cta">فتح Shizuku</string>
+    <string name="tier_unlock_matrix_header">ما يفتحه المستوى 1</string>
+    <string name="tier_unlock_matrix_body">• فرض إيقاف حقيقي لتطبيقات الخلفية الثقيلة\n• تقليص مؤقت النظام الشامل (pm trim-caches)\n• تعطيل التطبيقات الدعائية واستعادتها بسهولة\n• ضبط DNS الخاص ومقياس الحركة 0.5x أو إيقافها</string>
+    <string name="tier_adb_header">ADB اللاسلكي المحلي (127.0.0.1)</string>
+    <string name="tier_adb_desc">فعّل تصحيح أخطاء الشبكة في خيارات المطور بالتلفاز ثم ابحث أو اتصل محلياً.</string>
+    <string name="tier_adb_selected_port">المنفذ المحدد: %1$d</string>
+    <string name="tier_adb_discover_cta">بحث تلقائي</string>
+    <string name="tier_adb_disconnect_cta">قطع اتصال ADB</string>
+    <string name="tier_adb_connect_cta">اتصال ADB محلي</string>
+
+    <!-- Honest 5s Settle Tracking & Protected Apps -->
+    <string name="rescue_restarted_settle_note">أعاد %1$d تطبيق تشغيل نفسه بعد 5 ثوانٍ</string>
+    <string name="protected_reason_self">التطبيق نفسه</string>
+    <string name="protected_reason_launcher">واجهة التلفاز الرئيسية</string>
+    <string name="protected_reason_ime">لوحة المفاتيح والريموت</string>
+    <string name="protected_reason_play_services">خدمات Google Play</string>
+    <string name="protected_reason_tv_core">نظام التلفاز الأساسي</string>
+    <string name="protected_reason_drm">حماية العرض (DRM)</string>
+    <string name="protected_reason_active_media">يعرض فيديو أو صوتاً الآن</string>
+    <string name="protected_reason_user_pinned">محمي بواسطتك</string>
+    <string name="apps_pss_format">الذاكرة المستخدمة: %1$s</string>
+    <string name="apps_protected_badge">محمي</string>
+    <string name="apps_tier1_forcestop_cta">فرض الإيقاف</string>
+    <string name="apps_tier1_restrict_cta">تقييد الخلفية</string>
+    <string name="apps_protect_cta">حماية</string>
+    <string name="apps_unprotect_cta">إلغاء الحماية</string>
+
+    <!-- Storage Breakdown, SAF Cleaner & Unused Apps -->
+    <string name="storage_cat_apps">التطبيقات والبيانات</string>
+    <string name="storage_cat_cache">الملفات المؤقتة</string>
+    <string name="storage_cat_system_other">النظام والوسائط</string>
+    <string name="storage_cat_free">المساحة الفارغة</string>
+    <string name="storage_below_20_banner">تنبيه التخزين: متاح %1$d%% فقط (أقل من 20%%)</string>
+    <string name="storage_breakdown_header">تفصيل مساحة التخزين</string>
+    <string name="storage_tier1_trim_cta">تنظيف مؤقت النظام (المستوى 1)</string>
+    <string name="storage_saf_header">فحص المجلدات وتنظيف المخلفات</string>
+    <string name="storage_saf_idle">اختر مجلد التنزيلات أو أي مجلد لتنظيف ملفات APK والملفات المؤقتة والمجلدات الفارغة.</string>
+    <string name="storage_saf_summary">المجلد: %1$s · APK: %2$d · مؤقتة: %3$d · مجلدات فارغة: %4$d · متاح للتنظيف: %5$s</string>
+    <string name="storage_saf_pick_cta">اختيار مجلد</string>
+    <string name="storage_saf_delete_cta">حذف المخلفات (%1$d)</string>
+    <string name="storage_unused_apps_header">تطبيقات غير مستخدمة</string>
+    <string name="storage_days_unused">غير مستخدم منذ %1$d يوم</string>
+    <string name="storage_no_recent_use">لم يُستخدم مؤخراً</string>
+    <string name="storage_uninstall_cta">إلغاء التثبيت</string>
+
+    <!-- Weighted Health Dashboard & Priority Recommendations -->
+    <string name="deep_scan_weighted_title">تقييم حالة التلفاز: %1$d/100</string>
+    <string name="weight_storage">التخزين 30%%: %1$d</string>
+    <string name="weight_background">التطبيقات 25%%: %1$d</string>
+    <string name="weight_ram_psi">الذاكرة 15%%: %1$d</string>
+    <string name="weight_thermal">الحرارة 10%%: %1$d</string>
+    <string name="weight_uptime">التشغيل 10%%: %1$d</string>
+    <string name="weight_network">الشبكة 10%%: %1$d</string>
+    <string name="deep_scan_psi_label">ضغط الذاكرة: %.2f%% / %.2f%%</string>
+    <string name="deep_scan_recommendations_title">نصائح سريعة لتحسين الأداء</string>
+    <string name="rec_storage_low_title">المساحة الفارغة أقل من 20%</string>
+    <string name="rec_storage_low_detail">متاح %1$d%% فقط (%2$s). يُفضّل إبقاء ≥20%% مساحة فارغة لأداء سلس.</string>
+    <string name="rec_impact_high">أولوية عالية</string>
+    <string name="rec_impact_medium">أولوية متوسطة</string>
+    <string name="rec_action_open_storage">فتح التخزين</string>
+    <string name="rec_bg_apps_title">تطبيقات كثيرة تعمل بالخلفية</string>
+    <string name="rec_bg_apps_detail">%1$d تطبيق مفتوح يستهلك ذاكرة التلفاز.</string>
+    <string name="rec_action_trim_apps">إغلاق التطبيقات</string>
+    <string name="rec_uptime_title">التلفاز يعمل منذ مدة طويلة</string>
+    <string name="rec_uptime_detail">يعمل التلفاز متواصلاً منذ %1$s. إعادة التشغيل تنعش الذاكرة.</string>
+    <string name="rec_animations_title">سرعة القوائم على الوضع العادي 1.0x</string>
+    <string name="rec_animations_detail">تقليل سرعة الانتقالات إلى 0.5x يجعل التلفاز أسرع استجابة.</string>
+    <string name="rec_action_tweaks">فتح التسريع</string>
+    <string name="rec_network_title">بطء أو تقطع محتمل في الشبكة</string>
+    <string name="rec_network_detail">تم رصد بطء في الاستجابة أو خطر تقطع البث. افحص الشبكة وDNS.</string>
+    <string name="rec_action_network">فحص الشبكة</string>
+    <string name="rec_tier1_title">تفعيل التحكم المتقدم (المستوى 1)</string>
+    <string name="rec_tier1_detail">اربط Shizuku أو ADB اللاسلكي لإغلاق التطبيقات مباشرة وتنظيف المؤقت وتسريع الواجهة.</string>
+    <string name="rec_action_tier_setup">إعداد المستوى 1</string>
+
+    <!-- Network & DNS Optimizer -->
+    <string name="network_screen_title">تشخيص الشبكة وDNS</string>
+    <string name="network_screen_subtitle">قياس سرعة البث الحقيقية، والتذبذب، وقوة Wi-Fi/Ethernet، وزمن استجابة DNS.</string>
+    <string name="network_verdict_4k">جاهز لبث 4K</string>
+    <string name="network_verdict_hd">مناسب لبث HD فقط</string>
+    <string name="network_verdict_buffer">خطر تقطع البث</string>
+    <string name="network_verdict_offline">غير متصل</string>
+    <string name="network_verdict_unmeasured">لم يتم القياس بعد</string>
+    <string name="network_measuring_cta">جارٍ القياس…</string>
+    <string name="network_run_test_cta">تشغيل اختبار السرعة وDNS</string>
+    <string name="network_link_header">جودة الاتصال وسرعة البث</string>
+    <string name="network_metrics_line1">زمن الاستجابة: %1$s · التذبذب: %2$s</string>
+    <string name="network_metrics_line2">النطاق: %1$s · الإشارة: %2$s · الرابط: %3$s</string>
+    <string name="network_current_dns">DNS الخاص: %1$s</string>
+    <string name="network_open_wifi_settings">فتح إعدادات الشبكة</string>
+    <string name="network_dns_header">اختبار مزودي DNS وتبديل DNS الخاص</string>
+    <string name="network_dns_tier1_note">اختر أي مزود أدناه لتطبيق DNS الخاص فوراً عبر المستوى 1.</string>
+    <string name="network_dns_tier0_note">شغّل الاختبار لمقارنة سرعة DNS ثم افتح إعدادات الشبكة أو فعّل المستوى 1.</string>
+    <string name="network_dns_reset_auto">إرجاع DNS الخاص إلى التلقائي</string>
+
+    <!-- Speed-Up Tweaks & Streaming Mode -->
+    <string name="tweaks_screen_title">تسريع الواجهة ووضع البث</string>
+    <string name="tweaks_screen_subtitle">تعديل مقياس حركات النظام مع نسخة احتياطية للاستعادة أو تشغيل تطبيقات البث بهدوء.</string>
+    <string name="tweaks_anim_header">مقياس حركات النظام</string>
+    <string name="tweaks_current_scales">النوافذ %.1fx · الانتقال %.1fx · المحرك %.1fx</string>
+    <string name="tweaks_anim_tier1_desc">يتم حفظ القيم السابقة محلياً قبل التعديل لإمكانية التراجع في أي وقت.</string>
+    <string name="tweaks_anim_tier0_desc">يعرض المستوى 0 القيم الحالية ويفتح خيارات المطور؛ فعّل المستوى 1 للتطبيق الفوري.</string>
+    <string name="tweaks_scale_1x">1.0x عادي</string>
+    <string name="tweaks_scale_05x">0.5x سريع</string>
+    <string name="tweaks_scale_off">إيقاف (0x)</string>
+    <string name="tweaks_undo_cta">استعادة مقياس الحركات السابق</string>
+    <string name="tweaks_open_dev_options">خيارات المطور</string>
+    <string name="tweaks_streaming_header">وضع البث النظيف</string>
+    <string name="tweaks_streaming_desc">يغلق تطبيقات الخلفية غير المحمية قبل تشغيل تطبيق البث المفضل.</string>
+    <string name="tweaks_no_streaming_apps">لم يتم العثور على تطبيقات بث بعد.</string>
+    <string name="tweaks_launch_clean_cta">تنظيف وتشغيل</string>
+
+    <!-- Bloatware Manager -->
+    <string name="bloatware_screen_title">إدارة التطبيقات المدمجة (قابل للاستعادة)</string>
+    <string name="bloatware_screen_subtitle">تعطيل الحزم الدعائية للمستخدم 0 بأمان مع سجل استعادة كامل.</string>
+    <string name="bloatware_restore_all_cta">استعادة الكل (%1$d)</string>
+    <string name="bloatware_empty_title">لا توجد حزم دعائية معروفة</string>
+    <string name="bloatware_empty_body">الحزم المثبتة على هذا التلفاز لا تطابق قائمة التطبيقات الدعائية غير الضرورية.</string>
+    <string name="bloatware_protected_notice">حزمة نظام محمية — التعطيل مقفل</string>
+    <string name="bloatware_enable_cta">إعادة تفعيل الحزمة</string>
+    <string name="bloatware_disable_cta">تعطيل للمستخدم 0 (قابل للتراجع)</string>
+    <string name="bloatware_state_disabled">معطّل</string>
+    <string name="bloatware_safety_safe">آمن</string>
+    <string name="bloatware_safety_caution">بحذر</string>
+    <string name="bloatware_safety_locked">حرج / لا يُلمس</string>
+
+    <!-- Action Feedback -->
+    <string name="feedback_tier1_required">يتطلب المستوى 1 (Shizuku أو ADB اللاسلكي) للتنفيذ المباشر.</string>
+    <string name="feedback_action_applied">تم تطبيق الإجراء وحفظه بأمان.</string>
+    <string name="feedback_action_failed">تعذر إكمال الإجراء على هذا الجهاز.</string>
+    <string name="feedback_bloatware_restored">تمت استعادة الحزم المعطلة المحفوظة.</string>
+    <string name="feedback_saf_deleted">تم حذف الملفات المختارة بأمان.</string>
+
+    <!-- AdMob Monetization, AI Scan Quota & UMP Consent -->
+    <string name="ai_scans_remaining_badge">الفحوصات المتبقية اليوم: %1$d</string>
+    <string name="ai_scans_unlimited_badge">فحوصات غير محدودة · بدون إعلانات</string>
+    <string name="ai_scans_quota_reached_title">انتهى الفحص المجاني اليومي</string>
+    <string name="ai_scans_quota_reached_desc">لك فحص مجاني واحد يومياً. شاهد إعلاناً قصيراً لفتح فحص إضافي الآن.</string>
+    <string name="unlock_deep_hardware_check_title">فتح فحص إضافي اليوم</string>
+    <string name="unlock_deep_hardware_check_desc">تحتاج إلى فحص إضافي اليوم؟ شاهد إعلاناً قصيراً للحصول على +1 فحص.</string>
+    <string name="watch_video_plus_scans_cta">شاهد إعلاناً (+1 فحص)</string>
+    <string name="ad_loading_hint">جارٍ تجهيز الإعلان… اتصل بالإنترنت لفتح فحص إضافي.</string>
+    <string name="reward_scans_unlocked_toast">تم فتح فحص إضافي (+1)!</string>
+    <string name="done_cta">تم</string>
+    <string name="save_repair_report_cta">حفظ تقرير الإصلاح</string>
+    <string name="repair_report_saved_feedback">تم حفظ تقرير الإصلاح محلياً على الجهاز.</string>
+    <string name="settings_privacy_ads_title">الخصوصية وتفضيلات الإعلانات</string>
+    <string name="settings_privacy_ad_preferences_cta">الخصوصية وتفضيلات الإعلانات</string>
+    <string name="settings_privacy_form_unavailable">خيارات الخصوصية غير مطلوبة أو غير متوفرة حالياً بدون اتصال.</string>
+    <string name="settings_ad_free_title">الوضع بدون إعلانات (تجريبي)</string>
+    <string name="settings_ad_free_desc">يعطّل جميع الإعلانات البينية والمكافأة عبر الفحوصات وإنهاء التشخيص.</string>
+    <string name="tweaks_screen_test_cta">نمط اختبار شاشة التلفاز</string>
+    <string name="tweaks_screen_test_hint">وضع معايرة الألوان والإطارات بملء الشاشة نشط · اضغط رجوع أو اختيار للخروج</string>
+    <string name="usage_access_grant_cta">منح إذن وصول الاستخدام</string>
+    <string name="usage_access_fallback_snackbar">إعداد وصول الاستخدام مخفي في نظام هذا التلفاز. تم فتح إعدادات التطبيقات بدلاً منه.</string>
+    <string name="report_inaccurate_ai_advice_cta">الإبلاغ عن نصيحة ذكاء اصطناعي غير دقيقة</string>
+    <string name="ai_feedback_logged_toast">تم تسجيل ملاحظتك حول دقة الذكاء الاصطناعي محلياً. شكراً لك.</string>
+</resources>

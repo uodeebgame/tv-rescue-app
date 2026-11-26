@@ -1,0 +1,8 @@
+{
+  "name": "TV Rescue",
+  "description": "Native Android TV system maintenance assistant by Egyphs Entertainment",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
