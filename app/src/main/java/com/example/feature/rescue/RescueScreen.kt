@@ -15,9 +15,16 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.tv.material3.Text
+import androidx.tv.material3.Icon
+import androidx.tv.material3.MaterialTheme
 import androidx.compose.material.icons.Icons
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.automirrored.rounded.PlaylistPlay
 import androidx.compose.material.icons.rounded.Close
@@ -54,6 +61,7 @@ import com.example.design.TvHeader
 import com.example.design.TvPrimaryActionButton
 import com.example.design.TvRescueColors
 import com.example.design.TvSecondaryActionButton
+import com.example.design.TvStaticPanel
 import com.example.domain.model.RescueOutcomeType
 import com.example.domain.model.RescueUiState
 
@@ -85,6 +93,7 @@ fun RescueScreen(
 ) {
     val context = LocalContext.current
     val resultActionFocus = remember { FocusRequester() }
+    val rescueEmptyFocusRequester = remember { FocusRequester() }
     val result = uiState.result
     var wasRunning by remember { mutableStateOf(uiState.isRescueRunning) }
 
@@ -162,6 +171,53 @@ fun RescueScreen(
                 isError = uiState.feedbackIsError,
                 onDismiss = onDismissFeedback,
             )
+        }
+
+        // Empty state: no rescue has run yet
+        if (result == null && !uiState.isRescueRunning) {
+            TvStaticPanel(
+                backgroundColor = TvRescueColors.panelRaised,
+                contentPadding = PaddingValues(24.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 24.dp, vertical = 20.dp)
+                    .focusRequester(rescueEmptyFocusRequester),
+            ) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.HealthAndSafety,
+                        contentDescription = null,
+                        tint = TvRescueColors.muted,
+                        modifier = Modifier.size(64.dp),
+                    )
+                    Text(
+                        text = stringResource(R.string.health_never_run),
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = TvRescueColors.text,
+                        textAlign = TextAlign.Center,
+                    )
+                    Text(
+                        text = stringResource(R.string.rescue_empty_body),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TvRescueColors.muted,
+                        textAlign = TextAlign.Center,
+                        maxLines = 3,
+                    )
+                    TvPrimaryActionButton(
+                        label = stringResource(R.string.rescue_my_tv),
+                        icon = Icons.Rounded.Replay,
+                        onClick = onRunAgain,
+                        testTag = "rescue_empty_start",
+                        height = 48.dp,
+                        modifier = Modifier.fillMaxWidth().widthIn(max = 340.dp),
+                    )
+                }
+            }
         }
 
         // Full-Screen Orbital Stage: owns 100% of middle vertical space, structurally separated from footer toolbar.

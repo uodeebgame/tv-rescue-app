@@ -71,6 +71,7 @@
     <string name="health_threshold_margin">Low-memory threshold: %1$s</string>
     <string name="health_low_ram_badge">LOW-RAM TV HARDWARE</string>
     <string name="health_never_run">No rescue run yet</string>
+    <string name="rescue_empty_body">Run TV Rescue Routine to clear memory, stop unstopped apps, clear caches, and fix streaming lags.</string>
     <string name="footer_trust_line">No account · Works offline · No background service</string>
 
     <!-- Pressure Bands -->
