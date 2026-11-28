@@ -9,9 +9,16 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.CleaningServices
@@ -347,34 +354,46 @@ fun StorageScreen(
                                 color = TvRescueColors.attentionAmber,
                             )
                             Spacer(modifier = Modifier.height(6.dp))
-                            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                modules.unusedApps.take(4).forEach { unused ->
-                                    Row(
-                                        modifier = Modifier.fillMaxWidth(),
-                                        horizontalArrangement = Arrangement.SpaceBetween,
-                                        verticalAlignment = Alignment.CenterVertically,
+                            LazyVerticalGrid(
+                                columns = GridCells.Adaptive(minSize = 220.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(max = 400.dp),
+                                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp),
+                                contentPadding = PaddingValues(0.dp),
+                            ) {
+                                items(
+                                    items = modules.unusedApps.take(8),
+                                    key = { it.packageName },
+                                ) { unused ->
+                                    Column(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .widthIn(min = 180.dp),
+                                        horizontalAlignment = Alignment.CenterHorizontally,
                                     ) {
-                                        Column(modifier = Modifier.weight(1f)) {
-                                            Text(
-                                                text = unused.label,
-                                                style = MaterialTheme.typography.bodyMedium,
-                                                fontWeight = FontWeight.SemiBold,
-                                                color = TvRescueColors.text,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis,
-                                            )
-                                            val daysText = unused.daysSinceUsed?.let {
-                                                stringResource(R.string.storage_days_unused, it)
-                                            } ?: stringResource(R.string.storage_no_recent_use)
-                                            Text(
-                                                text = "${HeadroomAnalyzer.formatBytes(unused.totalBytes)} · $daysText",
-                                                style = MaterialTheme.typography.labelMedium,
-                                                fontFamily = TelemetryMonoFontFamily,
-                                                color = TvRescueColors.muted,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis,
-                                            )
-                                        }
+                                        Text(
+                                            text = unused.label,
+                                            style = MaterialTheme.typography.bodyMedium,
+                                            fontWeight = FontWeight.SemiBold,
+                                            color = TvRescueColors.text,
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis,
+                                            textAlign = TextAlign.Center,
+                                        )
+                                        val daysText = unused.daysSinceUsed?.let {
+                                            stringResource(R.string.storage_days_unused, it)
+                                        } ?: stringResource(R.string.storage_no_recent_use)
+                                        Text(
+                                            text = "${HeadroomAnalyzer.formatBytes(unused.totalBytes)} · $daysText",
+                                            style = MaterialTheme.typography.labelMedium,
+                                            fontFamily = TelemetryMonoFontFamily,
+                                            color = TvRescueColors.muted,
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis,
+                                            textAlign = TextAlign.Center,
+                                        )
                                         if (unused.canUninstall) {
                                             TvCompactChipButton(
                                                 label = stringResource(R.string.storage_uninstall_cta),
@@ -382,6 +401,7 @@ fun StorageScreen(
                                                 onClick = { onUninstallPackage(unused.packageName) },
                                                 testTag = "storage_uninstall_${unused.packageName}",
                                                 accentColor = TvRescueColors.recoveryCoral,
+                                                modifier = Modifier.fillMaxWidth(),
                                             )
                                         }
                                     }
