@@ -14,8 +14,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
@@ -178,19 +179,29 @@ fun BloatwareScreen(
                     }
                 }
             } else {
-                LazyColumn(
+                LazyVerticalGrid(
+                    columns = GridCells.Adaptive(minSize = 240.dp),
                     modifier = Modifier
                         .weight(1.05f)
                         .fillMaxHeight()
-                        .testTag("bloatware_list"),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                        .testTag("bloatware_grid"),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                    contentPadding = PaddingValues(0.dp),
                 ) {
                     items(candidates, key = { it.packageName }) { item ->
-                        BloatwareRow(
-                            item = item,
-                            selected = selected?.packageName == item.packageName,
-                            onClick = { selectedPkg = item.packageName },
-                        )
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .widthIn(min = 190.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                        ) {
+                            BloatwareRow(
+                                item = item,
+                                selected = selected?.packageName == item.packageName,
+                                onClick = { selectedPkg = item.packageName },
+                            )
+                        }
                     }
                 }
             }
