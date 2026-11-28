@@ -73,6 +73,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -482,6 +483,17 @@ private fun QuickToolsOverlayPanel(
     onToggleLanguage: () -> Unit,
     onOpenSettings: () -> Unit,
 ) {
+    // Focus chaining for D-pad navigation through all quick-tool buttons
+    val deepScanFocus = remember { FocusRequester() }
+    val appsFocus = remember { FocusRequester() }
+    val storageFocus = remember { FocusRequester() }
+    val networkFocus = remember { FocusRequester() }
+    val tweaksFocus = remember { FocusRequester() }
+    val bloatwareFocus = remember { FocusRequester() }
+    val tierSetupFocus = remember { FocusRequester() }
+    val restartFocus = remember { FocusRequester() }
+    val historyFocus = remember { FocusRequester() }
+
     Column(
         modifier = Modifier
             .width(468.dp)
@@ -520,7 +532,9 @@ private fun QuickToolsOverlayPanel(
                 onClick = onOpenApps,
                 testTag = "nav_apps",
                 height = 48.dp,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(appsFocus),
             )
         }
         Row(
@@ -533,7 +547,9 @@ private fun QuickToolsOverlayPanel(
                 onClick = onOpenStorage,
                 testTag = "nav_storage",
                 height = 48.dp,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(storageFocus),
             )
             TvSecondaryActionButton(
                 label = stringResource(R.string.nav_network),
@@ -541,7 +557,9 @@ private fun QuickToolsOverlayPanel(
                 onClick = onOpenNetwork,
                 testTag = "nav_network",
                 height = 48.dp,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(networkFocus),
             )
         }
         Row(
@@ -554,7 +572,9 @@ private fun QuickToolsOverlayPanel(
                 onClick = onOpenTweaks,
                 testTag = "nav_tweaks",
                 height = 48.dp,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(tweaksFocus),
             )
             TvSecondaryActionButton(
                 label = stringResource(R.string.nav_bloatware),
@@ -562,7 +582,9 @@ private fun QuickToolsOverlayPanel(
                 onClick = onOpenBloatware,
                 testTag = "nav_bloatware",
                 height = 48.dp,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(bloatwareFocus),
             )
         }
         Row(
@@ -576,7 +598,9 @@ private fun QuickToolsOverlayPanel(
                 testTag = "nav_tier_setup",
                 height = 48.dp,
                 accentColor = TvRescueColors.brassHighlight,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(tierSetupFocus),
             )
             TvSecondaryActionButton(
                 label = stringResource(R.string.nav_restart),
@@ -584,7 +608,9 @@ private fun QuickToolsOverlayPanel(
                 onClick = onOpenRestart,
                 testTag = "nav_restart",
                 height = 48.dp,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier
+                    .weight(1f)
+                    .focusRequester(restartFocus),
             )
         }
         TvSecondaryActionButton(
@@ -593,7 +619,9 @@ private fun QuickToolsOverlayPanel(
             onClick = onOpenHistory,
             testTag = "nav_history",
             height = 48.dp,
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier
+                .fillMaxWidth()
+                .focusRequester(historyFocus),
         )
 
         Box(
