@@ -31,6 +31,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.MaterialTheme
@@ -136,6 +137,76 @@ fun NetworkScreen(
                     height = 48.dp,
                     modifier = Modifier.focusRequester(benchmarkFocusRequester),
                 )
+            }
+        }
+
+        if (net.isMeasuring) {
+            TvStaticPanel(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("network_measuring_panel"),
+                backgroundColor = TvRescueColors.panel,
+                accentBorder = TvRescueColors.supportBlue.copy(alpha = 0.45f),
+                contentPadding = PaddingValues(24.dp),
+            ) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    Text(
+                        text = stringResource(R.string.network_measuring_title),
+                        style = MaterialTheme.typography.titleLarge,
+                        color = TvRescueColors.text,
+                        textAlign = TextAlign.Center,
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    Text(
+                        text = stringResource(R.string.network_measuring_body),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TvRescueColors.muted,
+                        textAlign = TextAlign.Center,
+                    )
+                }
+            }
+        } else if (net.errorDetail != null) {
+            TvStaticPanel(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("network_error_panel"),
+                backgroundColor = TvRescueColors.panel,
+                accentBorder = TvRescueColors.recoveryCoral.copy(alpha = 0.45f),
+                contentPadding = PaddingValues(24.dp),
+            ) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    Text(
+                        text = stringResource(R.string.network_error_title),
+                        style = MaterialTheme.typography.titleLarge,
+                        color = TvRescueColors.text,
+                        textAlign = TextAlign.Center,
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    Text(
+                        text = stringResource(R.string.network_error_body),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TvRescueColors.muted,
+                        textAlign = TextAlign.Center,
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    TvSecondaryActionButton(
+                        label = stringResource(R.string.network_run_test_cta),
+                        icon = Icons.Rounded.Refresh,
+                        onClick = onRunBenchmark,
+                        testTag = "network_retry_button",
+                        height = 48.dp,
+                        accentColor = TvRescueColors.recoveryCoral,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
             }
         }
 

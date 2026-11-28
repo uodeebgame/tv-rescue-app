@@ -509,6 +509,10 @@
     <string name="network_verdict_unmeasured">NOT BENCHMARKED</string>
     <string name="network_measuring_cta">Measuring…</string>
     <string name="network_run_test_cta">Run Speed &amp; DNS Test</string>
+    <string name="network_measuring_title">Running Benchmark…</string>
+    <string name="network_measuring_body">Measuring link speed, jitter, and DNS RTT. Please wait.</string>
+    <string name="network_error_title">Network Test Failed</string>
+    <string name="network_error_body">Could not complete the benchmark. Check your connection and try again.</string>
     <string name="network_link_header">LIVE LINK &amp; STREAMING THROUGHPUT</string>
     <string name="network_metrics_line1">Latency: %1$s · Jitter: %2$s</string>
     <string name="network_metrics_line2">Band: %1$s · RSSI: %2$s · Link: %3$s</string>
