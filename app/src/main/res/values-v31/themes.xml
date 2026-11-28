@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TvRescue" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/tv_ink</item>
+        <item name="android:colorBackground">@color/tv_ink</item>
+        <item name="android:windowSplashScreenBackground">@color/tv_ink</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/img_egyphs_logo_dark</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable/img_tv_rescue_logo_trans</item>
+        <item name="android:windowSplashScreenAnimationDuration">1500</item>
+    </style>
+</resources>
