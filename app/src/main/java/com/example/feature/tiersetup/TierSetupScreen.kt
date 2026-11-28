@@ -36,7 +36,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.data.shell.CapabilityTier
 import com.example.design.TelemetryMonoFontFamily
 import com.example.design.TvFeedbackBanner

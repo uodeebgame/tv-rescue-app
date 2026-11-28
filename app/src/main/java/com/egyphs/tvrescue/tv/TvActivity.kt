@@ -1,4 +1,4 @@
-package com.example.tv
+package com.egyphs.tvrescue.tv
 
 import android.content.Context
 import android.content.res.Configuration

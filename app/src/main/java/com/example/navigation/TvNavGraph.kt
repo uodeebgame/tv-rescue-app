@@ -26,7 +26,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.ads.AdManager
 import com.example.design.LocalReduceMotion
 import com.example.design.TvHeader
@@ -101,9 +101,21 @@ fun TvNavGraph(
         }
     }
 
-    BackHandler(enabled = currentRoute != TvRoutes.HOME && currentRoute != TvRoutes.RESCUE) {
+    BackHandler(enabled = true) {
         viewModel.clearFeedbackMessage()
-        navController.popBackStack(TvRoutes.HOME, inclusive = false)
+        when (currentRoute) {
+            TvRoutes.HOME -> {
+                // On home, back exits to TV home screen (predictive back gesture)
+                resolvedActivity?.onBackPressed()
+            }
+            TvRoutes.RESCUE -> {
+                // Back from rescue returns to home
+                navController.popBackStack(TvRoutes.HOME, inclusive = false)
+            }
+            else -> {
+                navController.popBackStack(TvRoutes.HOME, inclusive = false)
+            }
+        }
     }
 
     val isMainStageRoute = currentRoute == TvRoutes.HOME || currentRoute == TvRoutes.RESCUE

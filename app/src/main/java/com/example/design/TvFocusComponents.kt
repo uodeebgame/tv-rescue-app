@@ -105,7 +105,7 @@ import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.domain.model.UiText
 
 @Composable

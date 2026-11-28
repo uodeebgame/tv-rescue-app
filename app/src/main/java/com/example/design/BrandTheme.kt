@@ -12,7 +12,7 @@ import androidx.compose.ui.unit.sp
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Typography
 import androidx.tv.material3.darkColorScheme
-import com.example.R
+import com.egyphs.tvrescue.R
 
 val LocalReduceMotion = compositionLocalOf { false }
 val LocalLargeTextMode = compositionLocalOf { false }

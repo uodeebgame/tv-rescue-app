@@ -1,0 +1,8 @@
+Initial release of TV Rescue for Android TV.
+
+- Deep Scan and Rescue workflow for system maintenance
+- Apps manager, storage monitor, and smart restart
+- History tracking and Settings with accessibility options
+- Rewarded ads for extra daily scans; ad-free upgrade available
+- Bilingual English and Arabic support with RTL layout
+- TV-optimized D-pad navigation and 10-foot UI

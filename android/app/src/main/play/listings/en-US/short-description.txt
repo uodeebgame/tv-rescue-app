@@ -1,0 +1,1 @@
+Native Android TV system maintenance assistant. Scan, clean, and optimize your TV device in one tap.

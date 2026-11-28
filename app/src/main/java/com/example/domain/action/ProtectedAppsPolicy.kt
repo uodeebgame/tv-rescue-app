@@ -1,6 +1,6 @@
 package com.example.domain.action
 
-import com.example.R
+import com.egyphs.tvrescue.R
 
 data class ProtectionDecision(
     val isProtected: Boolean,

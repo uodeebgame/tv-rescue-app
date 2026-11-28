@@ -34,7 +34,7 @@ import androidx.compose.ui.unit.dp
 import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.design.TelemetryMonoFontFamily
 import com.example.design.TvRescueColors
 import com.example.design.TvSecondaryActionButton

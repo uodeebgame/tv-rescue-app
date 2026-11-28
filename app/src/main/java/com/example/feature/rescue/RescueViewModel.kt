@@ -9,7 +9,7 @@ import android.net.Uri
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.ads.AdConstants
 import com.example.ads.AdManager
 import com.example.data.local.LocalPreferencesRepository

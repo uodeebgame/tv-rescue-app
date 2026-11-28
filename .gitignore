@@ -16,3 +16,9 @@
 local.properties
 .env
 debug.keystore
+*.jks
+*.keystore
+play-service-account.json
+*.p12
+nul
+scratch.tmp

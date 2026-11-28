@@ -1,0 +1,16 @@
+TV Rescue is a native Android TV system maintenance assistant designed for big-screen, D-pad navigation.
+
+Keep your TV running smoothly with one-tap system diagnostics, background app cleanup, cache clearing, storage analysis, and smart restart recommendations.
+
+Key features:
+• Deep Scan: Analyze running apps, memory usage, and storage health
+• Rescue workflow: Close background apps, reclaim RAM, and clean app cache
+• Apps manager: View, sort, and remove unwanted packages
+• Storage: Monitor internal storage and clear large files
+• Restart: Smart reboot recommendations based on thermal and memory state
+• History: Track past maintenance runs and results
+• Settings: Language, reduced motion, large text, and ad preferences
+
+TV Rescue works entirely on-device. No account required. Optional rewarded ads let you earn extra daily scans. An ad-free upgrade is available in Settings.
+
+Privacy policy: https://egyphs-entertainment.web.app/privacy

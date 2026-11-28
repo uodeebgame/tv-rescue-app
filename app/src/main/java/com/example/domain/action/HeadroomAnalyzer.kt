@@ -1,6 +1,6 @@
 package com.example.domain.action
 
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.data.shell.CapabilityTier
 import com.example.domain.model.AppActivityStatus
 import com.example.domain.model.AppCandidate

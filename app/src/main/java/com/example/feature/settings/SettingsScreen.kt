@@ -33,7 +33,7 @@ import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Switch
 import androidx.tv.material3.SwitchDefaults
 import androidx.tv.material3.Text
-import com.example.R
+import com.egyphs.tvrescue.R
 import com.example.design.TelemetryMonoFontFamily
 import com.example.design.TvFeedbackBanner
 import com.example.design.TvFocusableCard
