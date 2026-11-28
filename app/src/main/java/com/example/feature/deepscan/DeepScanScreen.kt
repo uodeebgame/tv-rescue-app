@@ -136,8 +136,7 @@ fun DeepScanScreen(
                 contentPadding = PaddingValues(24.dp),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 24.dp, vertical = 20.dp)
-                    .focusRequester(emptyStateFocusRequester),
+                    .padding(horizontal = 24.dp, vertical = 20.dp),
             ) {
                 Column(
                     modifier = Modifier.fillMaxWidth(),
@@ -170,7 +169,7 @@ fun DeepScanScreen(
                         onClick = onStartDeepScan,
                         testTag = "deep_scan_empty_start",
                         height = 48.dp,
-                        modifier = Modifier.fillMaxWidth().widthIn(max = 340.dp),
+                        modifier = Modifier.fillMaxWidth().widthIn(max = 340.dp).focusRequester(emptyStateFocusRequester),
                     )
                 }
             }

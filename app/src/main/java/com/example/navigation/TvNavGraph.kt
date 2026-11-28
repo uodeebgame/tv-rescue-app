@@ -81,7 +81,6 @@ fun TvNavGraph(
     val reduceMotion = LocalReduceMotion.current
 
     fun navigateTopLevel(route: String) {
-        viewModel.clearFeedbackMessage()
         navController.navigate(route) {
             popUpTo(navController.graph.findStartDestination().id) {
                 saveState = true
@@ -92,7 +91,6 @@ fun TvNavGraph(
     }
 
     fun navigateToRescue() {
-        viewModel.clearFeedbackMessage()
         navController.navigate(TvRoutes.RESCUE) {
             popUpTo(navController.graph.findStartDestination().id) {
                 inclusive = false
@@ -102,7 +100,6 @@ fun TvNavGraph(
     }
 
     BackHandler(enabled = true) {
-        viewModel.clearFeedbackMessage()
         when (currentRoute) {
             TvRoutes.HOME -> {
                 // On home, back exits to TV home screen (predictive back gesture)
