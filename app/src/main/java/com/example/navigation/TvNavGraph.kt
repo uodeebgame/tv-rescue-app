@@ -17,6 +17,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -99,19 +101,26 @@ fun TvNavGraph(
         }
     }
 
+    var isHandlingBack = remember { mutableStateOf(false) }
     BackHandler(enabled = true) {
-        when (currentRoute) {
-            TvRoutes.HOME -> {
-                // On home, back exits to TV home screen (predictive back gesture)
-                resolvedActivity?.onBackPressed()
+        if (isHandlingBack.value) return@BackHandler
+        isHandlingBack.value = true
+        try {
+            when (currentRoute) {
+                TvRoutes.HOME -> {
+                    // On home, back exits to TV home screen (predictive back gesture)
+                    resolvedActivity?.onBackPressed()
+                }
+                TvRoutes.RESCUE -> {
+                    // Back from rescue returns to home
+                    navController.popBackStack(TvRoutes.HOME, inclusive = false)
+                }
+                else -> {
+                    navController.popBackStack(TvRoutes.HOME, inclusive = false)
+                }
             }
-            TvRoutes.RESCUE -> {
-                // Back from rescue returns to home
-                navController.popBackStack(TvRoutes.HOME, inclusive = false)
-            }
-            else -> {
-                navController.popBackStack(TvRoutes.HOME, inclusive = false)
-            }
+        } finally {
+            isHandlingBack.value = false
         }
     }
 
