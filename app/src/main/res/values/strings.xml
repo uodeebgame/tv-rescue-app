@@ -353,6 +353,9 @@
     <string name="deep_scan_complete_announce">Deep scan audit complete.</string>
     <string name="deep_scan_score_label">DEVICE HEALTH SCORE</string>
     <string name="deep_scan_rescan">RUN DEEP AUDIT AGAIN</string>
+    <string name="deep_scan_empty_title">No scan results yet</string>
+    <string name="deep_scan_empty_body">Run a Deep Hardware &amp; Storage Audit to see your TV’s health score, memory pressure, cache usage, and thermal status.</string>
+    <string name="deep_scan_start_cta">START DEEP AUDIT</string>
     <string name="deep_scan_mem_card">KERNEL MEMORY &amp; ZRAM SWAP</string>
     <string name="deep_scan_thermal_card">CPU LOAD, THERMAL &amp; HARDWARE</string>
     <string name="deep_scan_storage_card">PARTITIONS &amp; APP CACHES</string>

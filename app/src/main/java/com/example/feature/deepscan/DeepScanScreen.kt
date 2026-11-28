@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -51,6 +52,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.Icon
@@ -100,6 +102,7 @@ fun DeepScanScreen(
 ) {
     val context = LocalContext.current
     val rescanFocusRequester = remember { FocusRequester() }
+    val emptyStateFocusRequester = remember { FocusRequester() }
 
     LaunchedEffect(Unit) {
         if (uiState.deepScanReport == null && !uiState.isDeepScanning && !uiState.ads.isQuotaReached) {
@@ -124,6 +127,53 @@ fun DeepScanScreen(
                 messageRes = uiState.feedbackMessageRes,
                 onDismiss = onDismissFeedback,
             )
+        }
+
+        // Empty state: no scan has run yet (and none is in progress)
+        if (uiState.deepScanReport == null && !uiState.isDeepScanning) {
+            TvStaticPanel(
+                backgroundColor = TvRescueColors.panelRaised,
+                contentPadding = PaddingValues(24.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 24.dp, vertical = 20.dp)
+                    .focusRequester(emptyStateFocusRequester),
+            ) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Info,
+                        contentDescription = null,
+                        tint = TvRescueColors.muted,
+                        modifier = Modifier.size(64.dp),
+                    )
+                    Text(
+                        text = stringResource(R.string.deep_scan_empty_title),
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = TvRescueColors.text,
+                        textAlign = TextAlign.Center,
+                    )
+                    Text(
+                        text = stringResource(R.string.deep_scan_empty_body),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TvRescueColors.muted,
+                        textAlign = TextAlign.Center,
+                        maxLines = 3,
+                    )
+                    TvPrimaryActionButton(
+                        label = stringResource(R.string.deep_scan_start_cta),
+                        icon = Icons.Rounded.Refresh,
+                        onClick = onStartDeepScan,
+                        testTag = "deep_scan_empty_start",
+                        height = 48.dp,
+                        modifier = Modifier.fillMaxWidth().widthIn(max = 340.dp),
+                    )
+                }
+            }
         }
 
         // Top Audit Header Row
