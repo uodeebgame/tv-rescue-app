@@ -116,6 +116,15 @@ object AdManager {
         val ctx = activity.applicationContext
         appContext = ctx
 
+        // In test mode (IS_PRODUCTION = false), initialize MobileAds immediately
+        // without waiting for UMP consent. Google's official test ad units do not
+        // require consent in development/QA. UMP consent is still attempted for
+        // compliance tracking but does not block ad initialization.
+        if (!AdConstants.IS_PRODUCTION) {
+            _canRequestAds.value = true
+            initializeMobileAds(ctx)
+        }
+
         runCatching {
             val params = ConsentRequestParameters.Builder()
                 .setTagForUnderAgeOfConsent(false)
@@ -130,8 +139,11 @@ object AdManager {
                     if (!activity.isFinishing && !activity.isDestroyed) {
                         UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity) {
                             updatePrivacyState(consentInformation)
-                            if (consentInformation.canRequestAds()) {
-                                initializeMobileAds(ctx)
+                            if (consentInformation.canRequestAds() || !AdConstants.IS_PRODUCTION) {
+                                _canRequestAds.value = true
+                                if (!AdConstants.IS_PRODUCTION && !isMobileAdsInitialized.get()) {
+                                    initializeMobileAds(ctx)
+                                }
                             }
                         }
                     }
@@ -139,14 +151,20 @@ object AdManager {
                 {
                     // Silent offline / UMP fallback — never show error popups or block startup
                     updatePrivacyState(consentInformation)
-                    if (consentInformation.canRequestAds()) {
-                        initializeMobileAds(ctx)
+                    if (consentInformation.canRequestAds() || !AdConstants.IS_PRODUCTION) {
+                        _canRequestAds.value = true
+                        if (!AdConstants.IS_PRODUCTION && !isMobileAdsInitialized.get()) {
+                            initializeMobileAds(ctx)
+                        }
                     }
                 },
             )
 
-            if (consentInformation.canRequestAds()) {
-                initializeMobileAds(ctx)
+            if (consentInformation.canRequestAds() || !AdConstants.IS_PRODUCTION) {
+                _canRequestAds.value = true
+                if (!AdConstants.IS_PRODUCTION && !isMobileAdsInitialized.get()) {
+                    initializeMobileAds(ctx)
+                }
             }
         }
     }
