@@ -12,12 +12,12 @@ plugins {
 
 android {
   namespace = "com.egyphs.tvrescue"
-  compileSdk = 35
+  compileSdk = 36
 
   defaultConfig {
     applicationId = "com.egyphs.tvrescue.ynvecd"
     minSdk = 24
-    targetSdk = 34
+    targetSdk = 36
     versionCode = 1
     versionName = "1.0"
 
