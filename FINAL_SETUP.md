@@ -19,11 +19,16 @@ Upload the listing files already created:
 - `android/app/src/main/play/listings/ar/short-description.txt`
 - `android/app/src/main/play/listings/ar/full-description.txt`
 
-### Assets (upload via Play Console UI)
-- `android/app/src/main/play/images/icon/` → 512×512 PNG app icon
-- `android/app/src/main/play/images/featureGraphic/` → 1024×500 PNG
-- `android/app/src/main/play/images/tvScreenshots/` → TV screenshots (1920×1080)
-- `android/app/src/main/play/images/phoneScreenshots/` → Phone screenshots
+### Assets (generated + real ✅ — upload via Play Console UI)
+- `android/app/src/main/play/images/icon/ic_launcher.png` → 512×512 PNG app icon (generated from brand logo)
+- `android/app/src/main/play/images/featureGraphic/feature_graphic.png` → 1024×500 PNG (generated)
+- `android/app/src/main/play/images/tvScreenshots/` → 5× TV screenshots 2400×1080 (**real** — captured from emulator):
+  - `tv_screenshot_01.png` — Home screen
+  - `tv_screenshot_02.png` — Egypt/egyphs splash screen
+  - `tv_screenshot_03.png` — App logo splash screen
+  - `tv_screenshot_04.png` — Rescue scan orbit screen
+  - `tv_screenshot_05.png` — Active app screen
+- `android/app/src/main/play/images/phoneScreenshots/` → 2× phone screenshots 1080×2400 (generated placeholders — replace with real device screenshots)
 
 ### Release
 1. **Internal Testing** → Create release → Upload `app-release.aab`
@@ -40,8 +45,8 @@ Upload the listing files already created:
 ### Create Ad Units
 | Ad Unit | Format | Purpose |
 |---------|--------|---------|
-| `ca-app-pub-XXXX/XXXX` | Rewarded | "Watch Short Ad (+1 Scan)" bonus |
-| `ca-app-pub-XXXX/XXXX` | Interstitial | Post-workflow (90s cooldown, skip session 1) |
+| `ca-app-pub-4489770480754566/5860767427` | Rewarded | "Watch Short Ad (+1 Scan)" bonus |
+| `ca-app-pub-4489770480754566/5421462922` | Interstitial | Post-workflow (90s cooldown, skip session 1) |
 | `ca-app-pub-XXXX/XXXX` | App Open | Cold launch (suppressed per UX policy) |
 
 ### Link AdMob to Play Console

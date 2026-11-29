@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920170397070",
+    "project_id": "egyphs-entertainment",
+    "storage_bucket": "egyphs-entertainment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920170397070:android:4ba8962d2ebcdd99acb8df",
+        "android_client_info": {
+          "package_name": "com.egyphs.tvrescue.ynvecd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpPUxFsaet1rCzY9aRHbTmkAGWUVbnebw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

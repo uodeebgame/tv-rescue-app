@@ -8,7 +8,7 @@ package com.example.ads
  * the PROD_* constants with verified AdMob production IDs.
  */
 object AdConstants {
-    const val IS_PRODUCTION: Boolean = false
+    const val IS_PRODUCTION: Boolean = true
 
     // Official Google AdMob Test IDs
     const val TEST_APP_ID = "ca-app-pub-3940256099942544~3347511713"
@@ -16,9 +16,9 @@ object AdConstants {
     const val TEST_REWARDED_ID = "ca-app-pub-3940256099942544/5224354917"
 
     // Production AdMob ID placeholders (replace before setting IS_PRODUCTION = true)
-    const val PROD_APP_ID = "ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY"
-    const val PROD_INTERSTITIAL_ID = "ca-app-pub-XXXXXXXXXXXXXXXX/2222222222"
-    const val PROD_REWARDED_ID = "ca-app-pub-XXXXXXXXXXXXXXXX/3333333333"
+    const val PROD_APP_ID = "ca-app-pub-4489770480754566~9796143004"
+    const val PROD_INTERSTITIAL_ID = "ca-app-pub-4489770480754566/5421462922"
+    const val PROD_REWARDED_ID = "ca-app-pub-4489770480754566/5860767427"
 
     val appId: String
         get() = if (IS_PRODUCTION) PROD_APP_ID else TEST_APP_ID
